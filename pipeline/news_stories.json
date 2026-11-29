@@ -1,5 +1,27 @@
 [
   {
+    "id": "news-d901ff26816b",
+    "title": "Ottawa announces $21M to help prevent child abuse and family violence",
+    "summary": "The federal government is providing $21 million to support initiatives aimed at preventing child abuse and family violence.",
+    "amount": 21000000,
+    "date": "2026-11-29",
+    "fiscal_year": "2026-27",
+    "department": "Public Health Agency of Canada",
+    "dept_code": "PHAC",
+    "program_code": "BVP01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "WestCentralOnline",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDk3ZVF3Q2xyQkQtb0tBX1hidGFXclRkME1PWkNESjZ0NmJobnVIeWE4ZXlFUHo3QmJOcFNNQmtvbjJ5Rms0bmxFcFJqRlQ5WmI3SnAtbzh1S2NUS2E4aER5a1Z0QWVOM2plaGhIaWg3S3hGTXptYnpuSUI0VEEtRUk1ZXB0aUN2ZmNGTGJUc09XUjB3d3Itb0J0cXBwd05iTExnb1FiNWNSSVh4RlZ6TXJDdU5tMDRDZkE?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-d901ff26816b.webp",
+    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-21-million-to-help-prevent-child-abuse-and-family-violence",
+    "image_credit": "WestCentralOnline"
+  },
+  {
     "id": "news-0ea25d80ff85",
     "title": "Federal AI Compute Access Fund reaches $1 billion with support for 45 firms",
     "summary": "The federal AI Compute Access Fund reached $1 billion as the government provided backing to 45 additional companies.",
@@ -164,6 +186,28 @@
     "image_url": "/story-images/news/news-0a2b8f2487d0.webp",
     "image_source_url": "https://www.theglobeandmail.com/canada/article-canada-investment-summit-costs-topped-81-million/",
     "image_credit": "The Globe and Mail"
+  },
+  {
+    "id": "news-8c369c0de550",
+    "title": "Canada adds $10.7M for sockeye salmon at Upper Fraser Hatchery",
+    "summary": "The federal government is contributing $10.7 million for sockeye salmon enhancement at the Upper Fraser Hatchery with Lheidli T'enneh Nation.",
+    "amount": 10700000,
+    "date": "2026-11-26",
+    "fiscal_year": "2026-27",
+    "department": "Fisheries and Oceans Canada",
+    "dept_code": "FO",
+    "program_code": "BTF04",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Nature World News",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTkx2RWp0UDVIMEIwaHpXZldOVV84RTNyZG52aVc0YWdGc2NsX3VMQmh6M1dKdElua1dJVzR2NklWamJaTDM4Q0pGRjNNS2hsYkZON0VQWnNqOUNBdGtKeEZwNXhLVUpwM2lHLWlyaGhsY1k1MEdKU3U5TTBPbktfUUNMVGtWOXc2V1REMjJud3JMMmZablAxNWhhU214by1LczB5LVJ4cDNmX0xObm1qdEl0T3BGOGN5cG55U2h5NTB2Tkd5dDNkRjdtMEFiNWZMTWl5cFppM3BRdw?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-8c369c0de550.webp",
+    "image_source_url": "https://www.natureworldnews.com/articles/74099/20261126/canada-adds-107-million-sockeye-salmon-upper-fraser-hatchery-lheidli-tenneh-nation.htm",
+    "image_credit": "Nature World News"
   },
   {
     "id": "news-f98f32b49739",
@@ -336,6 +380,32 @@
     "image_credit": "arabcanadanews.ca"
   },
   {
+    "id": "news-383ea5886666",
+    "title": "Government announces $464.5M for Ford plant in Oakville",
+    "summary": "Funding of $464.5 million was announced for the Ford Motor Co. plant in Oakville, Ontario.",
+    "amount": 464500000,
+    "date": "2026-11-20",
+    "fiscal_year": "2026-27",
+    "department": "Innovation, Science and Economic Development Canada",
+    "dept_code": "ISC",
+    "program_code": "BNP01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "CHCH",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZoTWtBamNvcE0ycFA3VGpSUm1PbVZ0Si1jdDhNN2F0UFFGamdxT3BfbXpXejlBZjI5ZVNtSXNvSDNheUs2QlJGY2xxMFRTZzFRaGk3TEdmdjhxLXk3cnh4YXZFZDhLS1hmUWV3b0FDaXY1RGRmNzRPak5xODFMd1ViVGNtcE1VNnpXS0JZcmhickpfQ1JPVXhRR09rUldMbGZabHZRVXdLd2pyS2JhR2V0OFFFY21vbjNldg?oc=5"
+      },
+      {
+        "label": "AutoServiceWorld.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGllNl9MbU5aREs4UHNieEJYQ3FrTTFhRmlFX0xRVmxDUUZvcUdnaktQWWJBbGlVeTNETUdvc3JZLWxCbHlOLURZMUFXYTFkaTZwaG9rMS1sUG9nOXdEVWJ5NnlWUUtIZlFrc0JZZ2czTy1vdXdMUmJ2WWFnaDJPMUpOZFpPbGppRXdDVldIRTVmc01veVFEcXc3MXpZckZTaTNwUFJ5NA?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-25cfa3573226.webp",
+    "image_source_url": "https://www.autoserviceworld.com/ottawa-invests-464-5-million-in-fords-oakville-manufacturing-expansion/",
+    "image_credit": "AutoServiceWorld.com"
+  },
+  {
     "id": "news-683dc60093bc",
     "title": "Ford receives $760 million from taxpayers for Ontario plant",
     "summary": "Ford is receiving $760 million from taxpayers for its manufacturing facility in Ontario.",
@@ -399,28 +469,6 @@
       {
         "label": "CBC",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3R0S2cyeVJEUkpVZEtjUWFDYmh5TlRUcTZMNUs0Ul91OHRQcjdKUnI2bzZLYUw4TmRBbUhnaWlZd0tqNmZZbUVxT3pQR1JiSk45UUpSYm1ZNzlhd0NxenpUVHl4djNXdWdGX1UtZERwc3g0N0xnQzNDei1iRHM4bGJNWkxzVjBJR1FSdkVxYVN5b3M4WXdQQVJHd28?oc=5"
-      }
-    ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
-  },
-  {
-    "id": "news-383ea5886666",
-    "title": "Government announces $464.5M for Ford plant in Oakville",
-    "summary": "Funding of $464.5 million was announced for the Ford Motor Co. plant in Oakville, Ontario.",
-    "amount": 464500000,
-    "date": "2026-11-20",
-    "fiscal_year": "2026-27",
-    "department": "Innovation, Science and Economic Development Canada",
-    "dept_code": "ISC",
-    "program_code": "BNP01",
-    "source_type": "news",
-    "level": "federal",
-    "sources": [
-      {
-        "label": "CHCH",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZoTWtBamNvcE0ycFA3VGpSUm1PbVZ0Si1jdDhNN2F0UFFGamdxT3BfbXpXejlBZjI5ZVNtSXNvSDNheUs2QlJGY2xxMFRTZzFRaGk3TEdmdjhxLXk3cnh4YXZFZDhLS1hmUWV3b0FDaXY1RGRmNzRPak5xODFMd1ViVGNtcE1VNnpXS0JZcmhickpfQ1JPVXhRR09rUldMbGZabHZRVXdLd2pyS2JhR2V0OFFFY21vbjNldg?oc=5"
       }
     ],
     "image_url": null,
@@ -2851,9 +2899,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFVsazVkMzkwandMLVhRSjhzajY5V0otNWl1QUM5bU1hNzZJZWlXa19PNml5VTZfX3pVdUpUVWRQUFA1VjNFN1dKWjA1SVo1ZFNzU1BPaEh5Q1FUanVtNjFLeTFkTHJxWldVOUg4dGw2SlM1TXEtQkxXR21qeElmV1VndFdkQ0Q2UkhRZ29RM2tIa2ROZTVudW1xdUJJb2xVMWtqQllZb242UQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-f60bf46051fe.webp",
-    "image_source_url": "https://www.ctvnews.ca/regina/yorkton/article/canada-announces-19m-for-yorkton-affordable-housing-repairs/",
-    "image_credit": "CTV News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-086732d628cb",
@@ -3399,9 +3447,9 @@
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORGJoMFJaa1d2UEJXdmQwYk12MnZGTkp1ajhZOV9aM0pKMHluWkJtOC1HUW03M1BVN0lXTzZZQy0xUmhEeEhhdW1uZC1Zbi1YaTczMHl3VVFzbmZsVkozSUowLVItR1NyeVRyZG5BRnB0N2Q3cUYxd1F4VFJ3Rk04UkZBVXFoNjF6S1UyejlTeUhJejUwc0RuaDI1TXRUMXBmRGJ0Yl9vY3Nva3ZGNmM4MUh6T3N1bmZ4Um80RWVYa1l1VTJNNjZIclZ2NGx3a0dp?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-65eb6bc71249.webp",
+    "image_source_url": "https://constructionreviewonline.com/c357m-via-rail-montreal-assembly-and-maintenance-facility-pomerleau-begins-construction-in-quebec/",
+    "image_credit": "Construction Review"
   },
   {
     "id": "news-9171f2abb740",
@@ -4174,7 +4222,7 @@
       }
     ],
     "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=Dfzrzl",
+    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=H0Cxbf",
     "image_credit": "IntraFish"
   },
   {
@@ -5011,9 +5059,9 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTjBsSXAwcGFCcjA0TzdweDBjNmJSTkpza1FKYTBPOGRfaTgxZ3RucTJuTUpVUGdZQWpOUVowN0lPb3JBZFZqUUxxVTJ4OWxZUWtfRV9LU3RGSVU0d2dQWFhKWEd3TG9ONTVpMUIwZmRnYVNPX3ZlNFF6Q2VIcHgzNEdYbE95eDV6?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-aec23c9f8e08.webp",
-    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-invests-over-1-172500463.html",
-    "image_credit": "Yahoo! Finance Canada"
+    "image_url": "/story-images/news/news-631c30f4a1ce.webp",
+    "image_source_url": "https://finance.yahoo.com/economy/policy/articles/government-canada-invests-over-1-172500169.html",
+    "image_credit": "Yahoo Finance"
   },
   {
     "id": "news-961d68580751",
