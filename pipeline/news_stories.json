@@ -1,5 +1,105 @@
 [
   {
+    "id": "news-4115a6b736bb",
+    "title": "Canada invests nearly $52 million to expand Ottawa-area organizations",
+    "summary": "The federal government is investing nearly $52 million to support the growth and expansion of businesses and organizations in the Ottawa area.",
+    "amount": 52000000,
+    "date": "2026-11-30",
+    "fiscal_year": "2026-27",
+    "department": "Federal Economic Development Agency for Southern Ontario",
+    "dept_code": "FEDSO",
+    "program_code": null,
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUY4YUlMSUFJTGpDODEzSWVpWlkweHVGUG1jbkdFeGpEY2tPQkdtcWRqc0tkWjNGeTcycFIyempRUEF2eENQdmxDdDQ2TXJmR05XeG9UcE15M09seXBTN2RhZWdYbVVLRnR2ZGJ4NVJNYXRDMjZCcFl5RWktYXQ5dGtneWxFSTUxNXhGSlIxbEx0cV9Y?oc=5"
+      },
+      {
+        "label": "Design Engineering Magazine",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWpmR3hkcDY2RlZCX29aUzVaQWR4Q1hiM0Izcm1wTUd5OW9pck9vNm4zZjZad3BOR1dsSS1ibEw0YmowR2ZsUkdhOUduLW05Wng3M3dsMFJoV0JoZTFnR09UOGViQlFNUGVFOEc4SktVVjlXTFRkS2RBSC1QNmlQTEN2LXEyQXlPOGZzRVpLT1VVSXJHYkNDRzhWNVE0VmFDaFZsSDRQWlMwNW02RHc?oc=5"
+      },
+      {
+        "label": "Canadian Manufacturing",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWUtSGMtMVBRY3F2c25ZLTdLWXVLZzBjbDdtVHRyQWJGYlF4aW9oUzh0emMtcXdxR1FpSEpKYTFQUm9YekNMSmlnXy1NNmRlSG5tVzVfQzI2cFVwbVl0b3hjcUlNeWlGUXZqSzI2QTF3eVZ2QXlmRkVRRDdxNkFtT0hBcFM0eTIwQW5GZWZVOG5pZlU4cHFZeW9BdXFJT3hScEZkdXRHMzdvT21rbzlhYk96YjF0V1VmcUhwZHFPSGF2SDg?oc=5"
+      },
+      {
+        "label": "CTV News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEVZU2hjbVFYWEFnSEU1QThtZTN0WkJPeWgxZlVvcVpVekh0cVpPSGNNeDRhZkpoQjVoWmFlY2FFUWtzclZvcEcwcUM3UUxqMG5FSDdzRWFic09kTkdaM2h0UmxfOVIxTHlfaDdQNzRXVEJrajdPdDZUUFFuOGZKajUwRmFRM3lPb2V3T1o4ZlJBdnJiMDRrX0FHbkpSQXlUTzU3cG1sTUpsR2VIQlRyOUMwUG0zY0U?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-42224767a9ce.webp",
+    "image_source_url": "https://www.ctvnews.ca/ottawa/article/ai-minister-announces-52m-for-ottawa-businesses-in-tech-manufacturing-defence/",
+    "image_credit": "CTV News"
+  },
+  {
+    "id": "news-243056f01f32",
+    "title": "Ottawa spends $31.8 million on Inuit Child Initiative",
+    "summary": "The federal government is providing $31.8 million in funding for the Inuit Child First Initiative.",
+    "amount": 31800000,
+    "date": "2026-11-30",
+    "fiscal_year": "2026-27",
+    "department": "Department of Indigenous Services",
+    "dept_code": "INDSC",
+    "program_code": "BYP06",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzBVU0FRNjRFcHV4cXJtTkZ2d0QyR3JMcWFya1JUQ3ZGX0xGYk1QRktzZlNwVC1nV2NNT2UzanJxaWdZbmVhMzR3SF9QSzEwbjFaLUZDTVptMWZOWEpJX0pkVU1DOWhsYU9mdEUycXBkWlFVZ2VmczNyNGhYY3AtMFhxZC04SXhCSXp0Q2tLZG4xdk5HMzlV?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-243056f01f32.webp",
+    "image_source_url": "https://wisevoter.com/world/ca/2026/11/30/inuit-child-first-initiative-spending-drop-2025-26",
+    "image_credit": "Wisevoter"
+  },
+  {
+    "id": "news-81092ce48e53",
+    "title": "Federal government pledges $50 million for Agriculture Clean Tech program",
+    "summary": "The federal government has pledged an additional $50 million to support the Agricultural Clean Technology Program.",
+    "amount": 50000000,
+    "date": "2026-11-30",
+    "fiscal_year": "2026-27",
+    "department": "Agriculture and Agri-Food Canada",
+    "dept_code": "AGR",
+    "program_code": "BWO04",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "The Western Producer",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlQ4MUhmN3JDRUE4WmZ1bjZ5bmY0TENnRWIxc00xZzg1U1RYbUVxeG9SQjJzT3Z0SGdBcDVUODAtLWk0aXg0RzdaSkc4aVcwazRNaWtqeVdlSjdmdEVwYkVwYUROY2syM3ZWakQtTEd5Ny0yVF8tSkVrTGZ4aTJ0ODdwWm9SbUNuOWFiakM5dEl3TGFySDlfNi1GWTZKVE93VlI1QzEyYVNzVkJVamJjS3VobHdQdllCNkE?oc=5"
+      }
+    ],
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
+  },
+  {
+    "id": "news-95e8a047e66f",
+    "title": "Canada unveils $6.5 billion strategy for forest sector",
+    "summary": "The federal government has unveiled a $6.5 billion national strategy to support and transform Canada's forest sector.",
+    "amount": 6500000000,
+    "date": "2026-11-30",
+    "fiscal_year": "2026-27",
+    "department": "Natural Resources Canada",
+    "dept_code": "NR",
+    "program_code": "BTO01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "METissue",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHUtbVdSVTgtVS05bzMwSVBjOENCNXh6akVJY3NDdUpTNktTeGgtdUtqRk9oMWtTeW5UQkgzQzJ1bmxHX0Jfdm9vbE90MTVRekQxejR1bDlTc1AxcWxtcndYNGpJM1AwSnhlLW1PdDZHREo5b2FWd0VRQU9YcHh5OTRXMjVzc2FSS29GanlHc0tBVldILXo5TUlJUQ?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-95e8a047e66f.webp",
+    "image_source_url": "https://www.metissue.com/news/anada-unveils-c6-5bn-forest-sector-strategy-to-transform-industry",
+    "image_credit": "METissue"
+  },
+  {
     "id": "news-d901ff26816b",
     "title": "Ottawa announces $21M to help prevent child abuse and family violence",
     "summary": "The federal government is providing $21 million to support initiatives aimed at preventing child abuse and family violence.",
@@ -20,6 +120,28 @@
     "image_url": "/story-images/news/news-d901ff26816b.webp",
     "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-21-million-to-help-prevent-child-abuse-and-family-violence",
     "image_credit": "WestCentralOnline"
+  },
+  {
+    "id": "news-85486ee14d03",
+    "title": "Ottawa launches $6.5-billion plan to revive forestry industry",
+    "summary": "A $6.5-billion federal initiative has been launched to assist and modernize the Canadian forestry industry.",
+    "amount": 6500000000,
+    "date": "2026-11-28",
+    "fiscal_year": "2026-27",
+    "department": "Natural Resources Canada",
+    "dept_code": "NR",
+    "program_code": "BTO01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Philippine Canadian Inquirer",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2poREN5OHBvdG5BN3o2Nl8xQTNVX3YzR2JQeG1nUFc4TEJTVUhxcFJfbnBndjZHeS1IbTlpaUNNQjZ6VkRJcHpHN0NWMzdaNEk1WnVXZ2Q1TDZkYVYyU21IWV9mYjhoa3RacHlVNWxQeXNGSEFaWXpwTklEWHA0T0VhZ3Jwck9QNElXVTQyUXpERFMxNjU4Sk1FZmwwMkVMWDF0TWw3VW1CZkdXQU85djlwc3o4NmRwNTB3Tg?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-85486ee14d03.webp",
+    "image_source_url": "https://canadianinquirer.net/2026/11/28/ottawa-launches-6-5-billion-plan-to-revive-canadas-struggling-forestry-industry/",
+    "image_credit": "Philippine Canadian Inquirer"
   },
   {
     "id": "news-0ea25d80ff85",
@@ -109,9 +231,9 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQblFEYUNCMkU1VTRaMDRHbnoxQVhfam93WkNrQnctZFZiWXhvUUlyUWdLUlJEMGRFbmpkWWRadFR0T1gwMGFLY3QzSnhTQU1xMThNNGxCNFo1NnFWeDh1aHozejdWa1FWZkxOYUl1OTk4RHcwVlZkek54N01pNWJjdkhBcHVGUk1YNXI3SEhZbm5RY3JvTWJ6WmpTbHdYcmtRS3VBeFdZUkNTdUprRGNNWEhYOGgwWTRONnQtaTZvWUpHYjdtTXc4QWhjbw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-d8d216e69c45.webp",
-    "image_source_url": "https://www.canadianmanufacturing.com/manufacturing/federal-government-announces-over-29-2m-for-24-projects-across-manitoba-323137/",
-    "image_credit": "Canadian Manufacturing"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-c4d022d2436b",
@@ -143,9 +265,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2FCU3BQXzBLZll4aFRvWlloZU1KQm12MHl6Q3Q1Tlh0aE5VUjZtclBNdEF2bmFIYWNMMEh5YjFnOUxGZFpnN3hPSUphX3NBem5HSWkxQ3J4dlU4VnZqRk5pM1gzZWoyY3hMUkJJOTBfSk9iaERpQkdNU3NrZVJYQ1lWdlViSGpoM3pWQVllcDV5VkVnQWhlaUt0dE01RVJ5dUlsRC1OOEdZWmM?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-c4d022d2436b.webp",
-    "image_source_url": "https://www.theglobeandmail.com/business/technology/article-ottawa-rolling-out-700-million-in-ai-compute-funding-evan-solomon/",
-    "image_credit": "The Globe and Mail"
+    "image_url": "/story-images/news/news-e0edb28ff0fd.webp",
+    "image_source_url": "https://www.unite.ai/canada-invests-700-million-more-to-expand-ai-compute-access-fund/",
+    "image_credit": "Unite.AI"
   },
   {
     "id": "news-a329bd9d6330",
@@ -187,9 +309,9 @@
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMW1Ray1JRUVIYmdvRk9hdFV6LUdUQXlIbm5SR0FxaVg0QXZHYllsemw0V0llRVJsZ3RqSzJhTnc5WUQwa2tLVXAtQzJfUVdaZ0ZYNlo5OUpZXzl4RDR3QUxkRllHWG5yQXFJNXgyWnY3NVU2a0stZ1BtemRMZFlaV3MyQkJLNDNQZjNnZkJDa29ER21uQU9fYmZ1ME0?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-0a2b8f2487d0.webp",
-    "image_source_url": "https://www.theglobeandmail.com/canada/article-canada-investment-summit-costs-topped-81-million/",
-    "image_credit": "The Globe and Mail"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-8c369c0de550",
@@ -259,6 +381,10 @@
       {
         "label": "Yahoo! Finance Canada",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2h0ZDRUSm1iRWpsdkk1LWxIUW9ETWhCa0trXzdFUDZYVlFaekNLUllSYUhLQnlmWmR0TWdWbV9kTVpORVdUWWNNYmVCOXN1SUlMTnpXV0gxTXhlNFc3YnJDdjdYVWg0VTFlYzl1QUI3dF8zelhyWU5DVk1aV1Q2UVllem8zMzF3Y3Q0aWRR?oc=5"
+      },
+      {
+        "label": "CityNews Vancouver",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSUtyZ2pzb1BTT0VidC1mNERTLVJkeWU2VHRTc3R5SGpNMkpUbV9EWjhYckVtR2JEa0MyZjc5dC1aUmV0aFJya2tEMFkzMDgxWWRiM3dyQ25xR1lEdjJyQm0xSEpsRmVQX0w3dmtYWjl4dlVvWVVMTndiUXpyTk1CaUt1cjZka1R2Yy14RzNiMGdxSkRzaEtYRFZDaW14Qkg4aFdGN0tfTmI1OTZYYVlYMnhHdWxSUmFkRjhkV09hU0ktdmc?oc=5"
       }
     ],
     "image_url": "/story-images/news/news-12e773f80f8e.webp",
@@ -1121,9 +1247,9 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWk4LVRnWHowbnZpV2FEYWZ1bnE3VjFBcklSNVVSUldMLXhKa2JmQTBnSWhGMkV4Z2F3ZmdBVmNJb04zcnhxb3UwSGxZWHVCV3d2RTR3RWF0MjBUXzBQLVk2emoxQ0VEYkNBb01VaXJROW9oZk5hYzBBazJWWXhuazB6NEt0SjZaSmdpR2NtbnNzRkVwbTJIQ2NERXQwSnJBRmc?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-d6c1c446df80.webp",
-    "image_source_url": "https://www.theglobeandmail.com/canada/article-ottawa-reveals-details-on-long-promised-600-million-for-screen-and/",
-    "image_credit": "The Globe and Mail"
+    "image_url": "/story-images/news/news-3a76664dd5ec.webp",
+    "image_source_url": "https://ca.news.yahoo.com/ottawa-outlines-details-600m-cancon-162211857.html",
+    "image_credit": "Yahoo News Canada"
   },
   {
     "id": "news-a5fc8805ae48",
@@ -1511,9 +1637,9 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0xVaHBwQlB1RGhEdDNNN29EbnZYMnBJcnplSFpUU2xmb1VIMHVia2w3RlF2SFRldVNVSHc4M2laS3NKeldvSlpVeGdZVVRGcy1UZjM0N3pYNmVVT01BT1ktbDVrVGw3aFJ2cVRkTTNxNXVLenRGR196eVB3QVc4WW1TWGhiV1AzZmZiZklROTh6SUE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-efab280b3256.webp",
+    "image_source_url": "https://pravdareport.com/news/world/171637-algoma-steel-coast-guard-icebreaker-contract/",
+    "image_credit": "PravdaReport"
   },
   {
     "id": "news-66c70a5180d3",
@@ -1537,9 +1663,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTA2SjRoSEdYV3RSdTBtYlpUQnBiS3dKanRQNjY0MDNtRURLTTIyREh4cVZVZHFQcDBWalhIekdlSF9HdzBQdGJ3NEhTdmVSLXZSMHdpV3FNZGx2Ni1telYyYUNUZjV1QWtGb2FxX3h0TGlsNXJ0dks2cjNoLUdiZjU4WHFjZlpNSXNoSGo2ZTFwTWZ0MFFIZFBpY3RobV90OERoZ2thUzFNbHR5Sk93?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-66c70a5180d3.webp",
-    "image_source_url": "https://www.netnewsledger.com/2026/11/04/bird-construction-gets-404-9-million-ottawa-science-hub-option-as-main-build-begins/",
-    "image_credit": "NetNewsLedger"
+    "image_url": "/story-images/news/news-0f05a6999da7.webp",
+    "image_source_url": "https://ontarioconstructionnews.com/bird-construction-awarded-405-million-contract-for-ottawa-science-facility",
+    "image_credit": "Ontario Construction News"
   },
   {
     "id": "news-ee75054add7f",
@@ -1611,9 +1737,9 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnhSeHRBdTNaQy1ZR3dIMGxVUUQ2dUExcldTRW1ST25hZmtEYURGZ3RvZ3hramxqSUpIMVVWY1ZQNzc3SG9yZ2pwLTNfRmVzQVp4QlcxWTE3SlQtVVRPYWlzeWR4TTRPZkw0dVVMRTQ3NkZiZzd6MndBUC1OUnNITXpESU8zbHdPU0FZbFlmQy1idEs5Wk9xOVlVNDZlMXNpVXJCNzg1Zw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-cdca2d370219.webp",
-    "image_source_url": "https://ontarioconstructionnews.com/ottawa-makes-15-million-available-for-zero-emission-transit-planning",
-    "image_credit": "Ontario Construction News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-19531230382c",
@@ -1963,9 +2089,9 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80QzFvaVEtR1JBancxd3BTNGhyRkJYTVN1cnE4ZUtua2VQMlBNU0VPZXVZMzA0M2tJc3FPVHVYUkd1UEkzVzJyYURpZVhteGE3X3J2cTF3cWVyWll2NzdzT093SkxxSjM2eEVrVVFrVmJwSWg0R0ROcmVn?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-62217be23d25.webp",
-    "image_source_url": "https://www.theglobeandmail.com/business/article-ottawa-buys-stake-in-cohere-357-billion-in-new-financing/",
-    "image_credit": "The Globe and Mail"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-127ea1223b45",
@@ -2837,9 +2963,9 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVZveC1oZEtfRHhpMnA2OWxTNEl3dURSR0F3YlA3ekdzdTVwRjVzRmtzVVl1M0FJTDB1QTROem1neDBEQWdyN3VTdGhUY0hEZENpWU5FaGNPLXVRNnc4V0c3eHNweFZwVGZkbGpKaEZqdmQ3VDJvNTY3U3JtMWxqTlNqbzFjNmdsT0dZd2VDSE5GVENVUlZqc2tYeDlKM2U0YTZBd0dIeVlJcVFlSFdxNWtqWQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-5a1ced5ed777.webp",
-    "image_source_url": "https://nationalpost.com/news/feds-spent-4-8m-on-microsoft-licenses-that-government-employees-didnt-even-use-ctf/",
-    "image_credit": "National Post"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-08d2e3ddf011",
@@ -2860,7 +2986,7 @@
       }
     ],
     "image_url": "/story-images/news/news-08d2e3ddf011.webp",
-    "image_source_url": "https://westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
+    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
     "image_credit": "WestCentralOnline"
   },
   {
@@ -3147,9 +3273,9 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFZBOW1qWlltekJWYWFsejl5UnI4dExBS3dSVkJZN2c5LUZPdF9lRWtJNElRcEpnYl9iN3BIX2sydEZWRHp4b0N5VEVGY0NJVFpDOFNEc05IYlNNa1dKbm81ZENIU1FvTFQ3VUpMMEtHYTVnbmRTUDFvQXNzcUZWQUFFTmhoc29JMExkTERzLUVYVkdBbWJibl82ODE5SzQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-65618e625be7.webp",
-    "image_source_url": "https://www.ctvnews.ca/ottawa/article/data-centre-for-canadas-cyber-spy-agency-to-be-built-in-ottawa-area/",
-    "image_credit": "CTV News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-68c1ae6d8999",
@@ -3169,9 +3295,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVEwU01sN2VjRDlqOXdjT1V3R1lHNXhtV2ltbkdlMHZSb0xpcjdlYjFqcU1hWTF3ZG92TTRHZTg1ZkMxaG9rZVhxMm5GcEhUZXpGM3I5VGhHdXB5cTdBVklPYzdoaDlYS0tieVhYVTFReVJkQlFWcnJhb09iZTljMGV4RjkzVm9pVlYtb2xIR2xLQVpaZTVyOVdTZXBkd1JyZjAzS3NvWkN2Qjhrb0ZKeWRQWnlHZjFYTFplTkJ1WmdTUllRZFFjaHEzRVFIV3BqR2t4dVk1MkV1MERRV2xTaFFHbw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-68c1ae6d8999.webp",
-    "image_source_url": "https://www.winnipegsun.com/news/manitoba/winnipeg-hosts-announcement-of-new-17-million-sport-boost/article_4aef6a2f-074d-48b7-be27-b9c9c44c8333.html",
-    "image_credit": "Winnipeg Sun"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-647c84241e24",
@@ -3297,9 +3423,9 @@
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ292VWZnTHpvb0p2bjl2OXFOdFJjUjEzYTBjdWxaLTVKc3RfY3RaLXNOQTRxMEFXeHBmVXI4QmZfRkNVazRGN1F2djRDNm5mbHlad1hyVmdrcW9HZnQzZ3hEVm9YaURRNnpmM2ZvcTlNcnJOYlprY3kxdm45TzQ1ZmNwZDlLV1Npa1J2UlFIRmZobXVvY2JOVEJob2tUd0ZycjE0R2diTWp1MlhHNXFHRl9mVjdQSVNqQVpadGZMWnZWTjNlU056WFRSSFNiVjRabnMxcXBkRDVfdnl3ZEJoQ216Z1JNdDVRX0NjQ09LdnNsbHV1eGlNM054TkNWcXRB?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-2577605b3e08.webp",
-    "image_source_url": "https://www.winnipegsun.com/national-news/health-canada-announces-6m-for-black-canadians-mental-health-addiction-supports/article_3b54a8b7-1993-4a66-a048-81a9ba179834.html",
-    "image_credit": "Winnipeg Sun"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-3082c44a5636",
@@ -4226,7 +4352,7 @@
       }
     ],
     "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=FALoZb",
+    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=VQa6wL",
     "image_credit": "IntraFish"
   },
   {
@@ -4731,9 +4857,9 @@
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmF1MlZYcjB2U0ZFeFNRVVV3YmlCYWNpMi1WbEFqNFRmWjdkdkxfNnB1OEZieXZyLWJiY1Fpd05Ibkp3NmZhbmN5UXJCYklleV92Zk5tSnhhWEtWWEJwT1VKZ21KMHROMndaZXlHLTRMRjVqVmZZWTBRa2lXMHI0X0U0ZVJrdzRnR0ZnYVN6TXQxdVJfUFJXOVNWQXVnYWNUczhnNmt1eWh5Sjc5VUE?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-bdfd47b776c5.webp",
-    "image_source_url": "https://www.theglobeandmail.com/business/article-ottawa-funding-paid-four-month-placements-in-skilled-trades/",
-    "image_credit": "The Globe and Mail"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-b5ea83557e46",
@@ -5129,9 +5255,9 @@
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2RxRXdyOVF0ejQtalpkTjB6Qk9Nblh2cHlBdUZEV3JyZFhMRk0ya2RSWThmU2NrUnd5VzA1NW04c0VnWXVTSktINGxleldDdnV4aTZmeEZVb0JBakNtbHItVHZmSnVoR1hUYVJEOXBrX1Z5MXlrUEtGZDBrczZOZjZLWHRKYldYTjByc0VYWkdkVDNQdnQxRkR0Zm1Ba0NTeGRzdGdwSk91VjM4cmc?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-a49f84fd54b2.webp",
+    "image_source_url": "https://www.hpcwire.com/off-the-wire/qubic-wins-ca1-5m-canadian-government-contract-for-cryogenic-amplifiers/",
+    "image_credit": "HPCwire"
   },
   {
     "id": "news-c4098e4bdd5c",
@@ -5203,9 +5329,9 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZiaHJxU054TzAxczVCRGxrT3JGb1dxQ1haN082cmE0dFhJRmhWdnlfS0xQUHIzS2VHUE5zaU9YUEZVZ1pBdzAtTjJEUURJTGFRS2RpYU54Vy13d1hrVXR2aWxQam16X09jVHFCT25wNkQ1a2tFbV80OXVVVjQ1NFNsa19JMVdIX1M0OUhPS1RIT0lBdmRiQXF0eDFRa2tiMEN2dkltMjdtM005X3k4SXoxekVJejA1UkdDU29Waw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-e23dd591b170.webp",
-    "image_source_url": "https://www.stocktitan.net/news/FCSMF/focus-graphite-establishes-c-2-0-million-revolving-credit-facility-h907zghywimy.html",
-    "image_credit": "Stock Titan"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-e6db6a4ce809",
@@ -5431,9 +5557,9 @@
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlNxSDJGNGdrQzYyMEhFRnNMTFFDU1c5Z1hEaFROSXdWemg5OVBBcGtkN3A2SjZwLXFhelpPNU02Q1VTWnVnRkdUWmtQTEFOd0RXOTBmMzhzdm9EbDliNXkyS3dVSmdTZnhmcExETzNhb1RmZjhlUHpiSS1EZ2RxSFFVM0FQTWt5YUxrWWVzWFBHUFpXSDAzaVNManRteUplakJmZGhGbm9HYVJwaEYtOUJR?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-0ed6f37bf9c8.webp",
-    "image_source_url": "https://www.on-sitemag.com/construction/pomerleau-lands-121-6m-federal-building-contract-in-st-johns/1003987929/",
-    "image_credit": "On-Site Magazine"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-28b59b949d4f",
