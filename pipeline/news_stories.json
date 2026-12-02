@@ -1,5 +1,39 @@
 [
   {
+    "id": "news-03a7b69e4a98",
+    "title": "Ottawa spent $6.1 billion on dental care last year",
+    "summary": "A report from the fiscal watchdog shows the federal government spent $6.1 billion on dental care over the past year.",
+    "amount": 6100000000,
+    "date": "2026-12-01",
+    "fiscal_year": "2026-27",
+    "department": "Health Canada",
+    "dept_code": "H",
+    "program_code": "BVG21",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "National Newswatch",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWERHS3FyYnE5bkZRYnhPZ29HY3FEZHZSWncyUjFjRXQwNG8wbURfVnpHXzE0ZUdHTlhIY3cwTEU4SUItc0ZvQnZfTVRqSmpzZFlfdzJ2aHZ5ZGZLY1kwSFNpbm1sV3p1MG9MUHBOb211bFgzSlZWWGMxVGZITmlOWjcwZUdIcmJZc1NzNG40SlpxMzZRRHNyWFZnb1FJR3VSaUN4QlJTaTY?oc=5"
+      },
+      {
+        "label": "arabcanadanews.ca",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZTBaaHVqdFEtcS1XcVJCcE5TWjNsbWs3SnVkY0g2dW1OVk5MNnhwRkliVU5heXBjanRNX2lYYWdjc25zT1V6S0ZKbkJIUVkwRFNkVlFJa09fSUZPc0xWMmtYTmRMWU1NU3JPY1VzTEJXSGlKck5fdEZOV184YkxuVklST3hVTlpKNGZRZ2NoVXdKMVlqSlpXOFZRVEU3Z3FaUTFkLUluVjd4RjVhYXZkY3NMUnVlRENZVnhrRG4zdGtqMDhMN0RBY3hZcFVQaDA?oc=5"
+      },
+      {
+        "label": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFQ0UGotWlE3SUhDc29aOG9wQ1d5SG5Uak1USjN4WGVfNUFBaGljOG82R3FiNWx1UW5QTHUyY3ZpOE1JUUVsYUF1QW9MaXN5OXZCYUZZM3NBYll1bGppX2hreUlicFlQR3NERDNjang1RG51NHcwSUdXbEtDUW4wcXVsMFdTeEtDcHlWUG12QzJvRGxL?oc=5"
+      },
+      {
+        "label": "The Hub | More Signal. Less Noise.",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVHlWNGdoME1rZUpvQTZ1YVVZbXpzS3ZRN1dWWDhyMXo3VW5tR2V5YktzLU15a1dONW4wamxVVkFzcFZocWhCZXVTVE93ZkxkcWEwOUdwQTlKNDZab09kanNxWDBQeDZKNDMxWURkd2R0cHltWjdVSkowbmhjSmNGNUI3NFFZSmpyMzRLUEFDSW1KeGUzc3F1UU5TenlVTHZYWlluN29TY1g1cmVTT2FYYkY0aGs0eEhTVzZRWHRwVHR1M2pYemdxWngwZEREMV9LOVRUcHd3dFozVmhacmtnd0dfbTc?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-03a7b69e4a98.webp",
+    "image_source_url": "https://nationalnewswatch.com/2026/12/01/ottawa-spent-6-1b-on-dental-care-last-year-fiscal-watchdog-finds",
+    "image_credit": "National Newswatch"
+  },
+  {
     "id": "news-4115a6b736bb",
     "title": "Canada invests nearly $52 million to expand Ottawa-area organizations",
     "summary": "The federal government is investing nearly $52 million to support the growth and expansion of businesses and organizations in the Ottawa area.",
@@ -98,6 +132,28 @@
     "image_url": "/story-images/news/news-95e8a047e66f.webp",
     "image_source_url": "https://www.metissue.com/news/anada-unveils-c6-5bn-forest-sector-strategy-to-transform-industry",
     "image_credit": "METissue"
+  },
+  {
+    "id": "news-9a0049213d12",
+    "title": "Sherbrooke armoury project estimated at $500 million",
+    "summary": "Department of National Defence estimates indicate the Sherbrooke armoury project will cost $500 million.",
+    "amount": 500000000,
+    "date": "2026-11-30",
+    "fiscal_year": "2026-27",
+    "department": "National Defence",
+    "dept_code": "ND",
+    "program_code": "BUS02",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "The Pulse of the Eastern Townships",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5Q04yU2l1OElNeHBDYXhFOVowTFFNT01xRFllRDB3M1JZX3JMUW9pSnZWeDZZOXdKeldpaTV6TTNBeVo0WDdJZlpTWFdDWEN1MThVQ0czMXRxQnFraEZQUDJaZzh3elVONHdJdGRoak1wOWZnX0w3c0lUUmc?oc=5"
+      }
+    ],
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-d901ff26816b",
@@ -231,9 +287,9 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQblFEYUNCMkU1VTRaMDRHbnoxQVhfam93WkNrQnctZFZiWXhvUUlyUWdLUlJEMGRFbmpkWWRadFR0T1gwMGFLY3QzSnhTQU1xMThNNGxCNFo1NnFWeDh1aHozejdWa1FWZkxOYUl1OTk4RHcwVlZkek54N01pNWJjdkhBcHVGUk1YNXI3SEhZbm5RY3JvTWJ6WmpTbHdYcmtRS3VBeFdZUkNTdUprRGNNWEhYOGgwWTRONnQtaTZvWUpHYjdtTXc4QWhjbw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-d8d216e69c45.webp",
+    "image_source_url": "https://www.canadianmanufacturing.com/manufacturing/federal-government-announces-over-29-2m-for-24-projects-across-manitoba-323137/",
+    "image_credit": "Canadian Manufacturing"
   },
   {
     "id": "news-c4d022d2436b",
@@ -912,6 +968,28 @@
     "image_credit": null
   },
   {
+    "id": "news-0953b945c473",
+    "title": "Federal government waives $4.5 billion in COVID-19 benefit debt",
+    "summary": "The federal government is waiving $4.5 billion in debt owed by ineligible recipients of COVID-19 emergency benefits.",
+    "amount": 4500000000,
+    "date": "2026-11-17",
+    "fiscal_year": "2026-27",
+    "department": "Employment and Social Development Canada",
+    "dept_code": "HRSD",
+    "program_code": "BGO24",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "CBC",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGRzdXJJSnJqSk5pdnpfRW1wWnJJNTVqZ0JmNkdRRGZOaGRqUjVzU3NKT3lxMHVsczg1c19Ca244VTk0c0RLUVA5ZGcyaG51d0UxOHRCRHN1WklNQ0ctX2xzSER1dGtSSWE2RmVHOUFfSTBLaVM3aWpYN0NwQXF4dGhxYUJ2bjg?oc=5"
+      }
+    ],
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
+  },
+  {
     "id": "news-875c6b006799",
     "title": "Fireweed to receive $9.8M in federal funding for Mactung tungsten project",
     "summary": "Fireweed Metals will receive $9.8 million in federal funding for its Mactung tungsten project.",
@@ -1188,6 +1266,28 @@
     "image_url": null,
     "image_source_url": null,
     "image_credit": null
+  },
+  {
+    "id": "news-c7d96a5a1388",
+    "title": "Ottawa announces $2.1 million for Alberta skilled trades program",
+    "summary": "The federal government is providing $2.1 million to support a skilled trades program in Alberta.",
+    "amount": 2100000,
+    "date": "2026-11-09",
+    "fiscal_year": "2026-27",
+    "department": "Employment and Social Development Canada",
+    "dept_code": "HRSD",
+    "program_code": "BGO29",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Calgary Herald",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNREJqeXVWdWxySFA0UUQ2bDhUeUFRRWdHLUtQSnVkUm5rNWhNSnVWMy1TZ1dneldkMFppYm1iU1lOd1pUeFRJcFFSVTVxMkkzMzE3ejRPZnd3bm84dEVNb2lxTlhVY1lMdGpfQll0QnhXMWJwdWdEZzgyUnZwVmtjMlA5dUxvdVVYMEhJN3VibnQxRHliRUtENzlSV2FHLXZWdUpTVUtQVnF5dnZMSC1FczJyVlVwU2lHd2IwV0VyNA?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-c7d96a5a1388.webp",
+    "image_source_url": "https://calgaryherald.com/news/alberta-politics/federal-government-announces-funding-alberta-based-skilled-trades-program/",
+    "image_credit": "Calgary Herald"
   },
   {
     "id": "news-d6c1c446df80",
@@ -1663,9 +1763,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTA2SjRoSEdYV3RSdTBtYlpUQnBiS3dKanRQNjY0MDNtRURLTTIyREh4cVZVZHFQcDBWalhIekdlSF9HdzBQdGJ3NEhTdmVSLXZSMHdpV3FNZGx2Ni1telYyYUNUZjV1QWtGb2FxX3h0TGlsNXJ0dks2cjNoLUdiZjU4WHFjZlpNSXNoSGo2ZTFwTWZ0MFFIZFBpY3RobV90OERoZ2thUzFNbHR5Sk93?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-0f05a6999da7.webp",
-    "image_source_url": "https://ontarioconstructionnews.com/bird-construction-awarded-405-million-contract-for-ottawa-science-facility",
-    "image_credit": "Ontario Construction News"
+    "image_url": "/story-images/news/news-66c70a5180d3.webp",
+    "image_source_url": "https://www.netnewsledger.com/2026/11/04/bird-construction-gets-404-9-million-ottawa-science-hub-option-as-main-build-begins/",
+    "image_credit": "NetNewsLedger"
   },
   {
     "id": "news-ee75054add7f",
@@ -1737,9 +1837,9 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnhSeHRBdTNaQy1ZR3dIMGxVUUQ2dUExcldTRW1ST25hZmtEYURGZ3RvZ3hramxqSUpIMVVWY1ZQNzc3SG9yZ2pwLTNfRmVzQVp4QlcxWTE3SlQtVVRPYWlzeWR4TTRPZkw0dVVMRTQ3NkZiZzd6MndBUC1OUnNITXpESU8zbHdPU0FZbFlmQy1idEs5Wk9xOVlVNDZlMXNpVXJCNzg1Zw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-cdca2d370219.webp",
+    "image_source_url": "https://ontarioconstructionnews.com/ottawa-makes-15-million-available-for-zero-emission-transit-planning",
+    "image_credit": "Ontario Construction News"
   },
   {
     "id": "news-19531230382c",
@@ -2963,9 +3063,9 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVZveC1oZEtfRHhpMnA2OWxTNEl3dURSR0F3YlA3ekdzdTVwRjVzRmtzVVl1M0FJTDB1QTROem1neDBEQWdyN3VTdGhUY0hEZENpWU5FaGNPLXVRNnc4V0c3eHNweFZwVGZkbGpKaEZqdmQ3VDJvNTY3U3JtMWxqTlNqbzFjNmdsT0dZd2VDSE5GVENVUlZqc2tYeDlKM2U0YTZBd0dIeVlJcVFlSFdxNWtqWQ?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-5a1ced5ed777.webp",
+    "image_source_url": "https://nationalpost.com/news/feds-spent-4-8m-on-microsoft-licenses-that-government-employees-didnt-even-use-ctf/",
+    "image_credit": "National Post"
   },
   {
     "id": "news-08d2e3ddf011",
@@ -2986,7 +3086,7 @@
       }
     ],
     "image_url": "/story-images/news/news-08d2e3ddf011.webp",
-    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
+    "image_source_url": "https://westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
     "image_credit": "WestCentralOnline"
   },
   {
@@ -3273,9 +3373,9 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFZBOW1qWlltekJWYWFsejl5UnI4dExBS3dSVkJZN2c5LUZPdF9lRWtJNElRcEpnYl9iN3BIX2sydEZWRHp4b0N5VEVGY0NJVFpDOFNEc05IYlNNa1dKbm81ZENIU1FvTFQ3VUpMMEtHYTVnbmRTUDFvQXNzcUZWQUFFTmhoc29JMExkTERzLUVYVkdBbWJibl82ODE5SzQ?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-65618e625be7.webp",
+    "image_source_url": "https://www.ctvnews.ca/ottawa/article/data-centre-for-canadas-cyber-spy-agency-to-be-built-in-ottawa-area/",
+    "image_credit": "CTV News"
   },
   {
     "id": "news-68c1ae6d8999",
@@ -3423,9 +3523,9 @@
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ292VWZnTHpvb0p2bjl2OXFOdFJjUjEzYTBjdWxaLTVKc3RfY3RaLXNOQTRxMEFXeHBmVXI4QmZfRkNVazRGN1F2djRDNm5mbHlad1hyVmdrcW9HZnQzZ3hEVm9YaURRNnpmM2ZvcTlNcnJOYlprY3kxdm45TzQ1ZmNwZDlLV1Npa1J2UlFIRmZobXVvY2JOVEJob2tUd0ZycjE0R2diTWp1MlhHNXFHRl9mVjdQSVNqQVpadGZMWnZWTjNlU056WFRSSFNiVjRabnMxcXBkRDVfdnl3ZEJoQ216Z1JNdDVRX0NjQ09LdnNsbHV1eGlNM054TkNWcXRB?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-2577605b3e08.webp",
+    "image_source_url": "https://www.winnipegsun.com/national-news/health-canada-announces-6m-for-black-canadians-mental-health-addiction-supports/article_3b54a8b7-1993-4a66-a048-81a9ba179834.html",
+    "image_credit": "Winnipeg Sun"
   },
   {
     "id": "news-3082c44a5636",
@@ -4019,9 +4119,9 @@
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM1FKZFZGWU96RVlaX3ZLVU9FU0s1UWFrbUZlejIwZzZzQ2dmQ0QwdlVKeW1SaTIyMzdjWV9yd01aemRzUjJRQ3N4aTltTmh2ZzFXelJpUEQtY1puNDFKaDNNOXNHaXQ1S1lYVzlaNV9fcE9ES0VVWjd6dlM1N3ZrUzNBbkUtQjh4ck5mLVUwRklLSTVxaEcta0s0QVJPZkRyTkNvY3Q0aFZZUFNUUHZLaDBWRFUtTU9yeTZRcEJIVUgtdy1QZ21DQk9adF9jTjVSSWU5ZGotN3Y5S09sYUI3VnBjMHg1al9jdlVMUmR1QXVQUlNtR280?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-6eb1611dd1e0.webp",
-    "image_source_url": "https://ca.finance.yahoo.com/news/fcm-government-canada-announce-66-150000508.html",
-    "image_credit": "Yahoo! Finance Canada"
+    "image_url": "/story-images/news/news-63d01441306a.webp",
+    "image_source_url": "https://environmentjournal.ca/fcm-supports-162-energy-efficiency-housing-projects-with-66-3m/",
+    "image_credit": "The Environment Journal"
   },
   {
     "id": "news-2ae005432c57",
@@ -4352,7 +4452,7 @@
       }
     ],
     "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=VQa6wL",
+    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=bGFDUb",
     "image_credit": "IntraFish"
   },
   {
@@ -5255,9 +5355,9 @@
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2RxRXdyOVF0ejQtalpkTjB6Qk9Nblh2cHlBdUZEV3JyZFhMRk0ya2RSWThmU2NrUnd5VzA1NW04c0VnWXVTSktINGxleldDdnV4aTZmeEZVb0JBakNtbHItVHZmSnVoR1hUYVJEOXBrX1Z5MXlrUEtGZDBrczZOZjZLWHRKYldYTjByc0VYWkdkVDNQdnQxRkR0Zm1Ba0NTeGRzdGdwSk91VjM4cmc?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-a49f84fd54b2.webp",
-    "image_source_url": "https://www.hpcwire.com/off-the-wire/qubic-wins-ca1-5m-canadian-government-contract-for-cryogenic-amplifiers/",
-    "image_credit": "HPCwire"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-c4098e4bdd5c",
@@ -5329,9 +5429,9 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZiaHJxU054TzAxczVCRGxrT3JGb1dxQ1haN082cmE0dFhJRmhWdnlfS0xQUHIzS2VHUE5zaU9YUEZVZ1pBdzAtTjJEUURJTGFRS2RpYU54Vy13d1hrVXR2aWxQam16X09jVHFCT25wNkQ1a2tFbV80OXVVVjQ1NFNsa19JMVdIX1M0OUhPS1RIT0lBdmRiQXF0eDFRa2tiMEN2dkltMjdtM005X3k4SXoxekVJejA1UkdDU29Waw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-e23dd591b170.webp",
+    "image_source_url": "https://www.stocktitan.net/news/FCSMF/focus-graphite-establishes-c-2-0-million-revolving-credit-facility-h907zghywimy.html",
+    "image_credit": "Stock Titan"
   },
   {
     "id": "news-e6db6a4ce809",
@@ -5557,9 +5657,9 @@
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlNxSDJGNGdrQzYyMEhFRnNMTFFDU1c5Z1hEaFROSXdWemg5OVBBcGtkN3A2SjZwLXFhelpPNU02Q1VTWnVnRkdUWmtQTEFOd0RXOTBmMzhzdm9EbDliNXkyS3dVSmdTZnhmcExETzNhb1RmZjhlUHpiSS1EZ2RxSFFVM0FQTWt5YUxrWWVzWFBHUFpXSDAzaVNManRteUplakJmZGhGbm9HYVJwaEYtOUJR?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-0ed6f37bf9c8.webp",
+    "image_source_url": "https://www.on-sitemag.com/construction/pomerleau-lands-121-6m-federal-building-contract-in-st-johns/1003987929/",
+    "image_credit": "On-Site Magazine"
   },
   {
     "id": "news-28b59b949d4f",
