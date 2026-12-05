@@ -44,6 +44,28 @@
     "image_credit": null
   },
   {
+    "id": "news-c5c1713ce423",
+    "title": "Canada invests $2.3 million to modernize Yarmouth Golf and Curling Centre",
+    "summary": "The Government of Canada is investing $2.3 million to modernize the Yarmouth Golf and Curling Centre.",
+    "amount": 2300000,
+    "date": "2026-12-04",
+    "fiscal_year": "2026-27",
+    "department": "Atlantic Canada Opportunities Agency",
+    "dept_code": "ACOA",
+    "program_code": "BED01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDVoWGtBOEhxWlpzWGo3WW44d2ViMWJuYTN4MnVzbDN0dC11STI1djNiWkdOaTduazMwZWxVOGZBMlJmQmQ5a1V1YmNZcDVQRlNXQ3pUNjQ1TnhUd2FFcDhhOGF1ZDNHcHIxeU5jTEJqQjJ1d0drTXlmR3ZjUllRbkI2dlA2LVVwTTRiWmRKV2VLZE1PcUJmQno1SQ?oc=5"
+      }
+    ],
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
+  },
+  {
     "id": "news-2deb70bae88f",
     "title": "Ottawa unveils $60-million Atlantic salmon conservation fund",
     "summary": "The federal government unveiled a $60-million fund dedicated to Atlantic salmon conservation.",
@@ -229,9 +251,9 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcDR4bEw2Yi1kUk5Kd05pbWExbXVQcTJldER2YlE4SzB2OS1nTHRJa3VpcVliQTQ0VmdYZjlKNkd2OU5fa2w0WllReVdGT0paUXhMMmN4LXNrNll5Z3FVa3RrSlZ3d01maHB4dlVXLWxQRzUzeVpGb2J4Z2dRRE9zR3RVWlZGTDhHQTY5Nlh2bUE2S3dIRmJMQ0JoMDZwbDFGUVJneGRjTTZyU25pSmZhbHIwdkp6TU5CNnc5VjNVbw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-b87075d3eb86.webp",
+    "image_source_url": "https://www.stocktitan.net/news/SIGA/siga-secures-contract-valued-at-up-to-47-million-from-public-health-0zays17wcsst.html",
+    "image_credit": "Stock Titan"
   },
   {
     "id": "news-10517daf1bff",
@@ -1292,6 +1314,28 @@
     "image_credit": null
   },
   {
+    "id": "news-e58855825ce4",
+    "title": "City approves $1 million in federal funding for shelter infrastructure",
+    "summary": "A municipality has approved $1 million in federal funding dedicated to new shelter infrastructure.",
+    "amount": 1000000,
+    "date": "2026-11-17",
+    "fiscal_year": "2026-27",
+    "department": "Office of Infrastructure of Canada",
+    "dept_code": "OICC",
+    "program_code": "BYC04",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "CTV News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWncxa1I1TVJIeHJPcHlYVm9qZTE4Z294bVpBVUpOY0Z5VHV5VjdZem5EaUtLeUVobHJ2UzdLMy1hRVBpamNDRTlJT1o4TUQ1M3NnQy04YmVpUDZNeTJQM0diVzZIWGhaYzFWOTVnU3U4VFBkWEZYZDZ0WDJCOWh2ZGo4MVhhVUdZYThQR0FRVFdOVmZjWXVnaWxUOHV6NS1PcVI3dWhFd2YzMWNJckNBbXhhZHkyZw?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-e58855825ce4.webp",
+    "image_source_url": "https://www.ctvnews.ca/saskatoon/article/city-approves-1-million-in-federal-funding-for-new-shelter-infrastructure/",
+    "image_credit": "CTV News"
+  },
+  {
     "id": "news-875c6b006799",
     "title": "Fireweed to receive $9.8M in federal funding for Mactung tungsten project",
     "summary": "Fireweed Metals will receive $9.8 million in federal funding for its Mactung tungsten project.",
@@ -1852,6 +1896,28 @@
     "image_credit": null
   },
   {
+    "id": "news-626ba01dd4a7",
+    "title": "Ottawa invests $4 million per year in Indigenous sport",
+    "summary": "The federal government is investing $4 million annually to support Indigenous sport.",
+    "amount": 4000000,
+    "date": "2026-11-06",
+    "fiscal_year": "2026-27",
+    "department": "Canadian Heritage",
+    "dept_code": "CH",
+    "program_code": "BSF01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmtTUS1mSzZtMU4xYmttNnRhZHBZNnR1c1ktcFZiYzVWYnZSeDU5MGFNRTVvc1lrV1pJQ3RVdDgwME1TT21HeVdjMmk1X1NxdEdSYjkzTnlIcHl6QWFNemFJWlhtWEp5dmNvX1M1UUVkNi1GZ2FGbjF5a0pBU3E3cnRhVWZoYTBsNm9MdWtPazluZw?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-626ba01dd4a7.webp",
+    "image_source_url": "https://wisevoter.com/world/ca/2026/11/06/canada-invests-4m-indigenous-sport-budget-2026",
+    "image_credit": "Wisevoter"
+  },
+  {
     "id": "news-3dbca777e0c1",
     "title": "CBC/Radio-Canada receives $300 million in federal budget",
     "summary": "CBC/Radio-Canada was allocated $300 million in the federal budget.",
@@ -2139,9 +2205,9 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnhSeHRBdTNaQy1ZR3dIMGxVUUQ2dUExcldTRW1ST25hZmtEYURGZ3RvZ3hramxqSUpIMVVWY1ZQNzc3SG9yZ2pwLTNfRmVzQVp4QlcxWTE3SlQtVVRPYWlzeWR4TTRPZkw0dVVMRTQ3NkZiZzd6MndBUC1OUnNITXpESU8zbHdPU0FZbFlmQy1idEs5Wk9xOVlVNDZlMXNpVXJCNzg1Zw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-cdca2d370219.webp",
+    "image_source_url": "https://ontarioconstructionnews.com/ottawa-makes-15-million-available-for-zero-emission-transit-planning",
+    "image_credit": "Ontario Construction News"
   },
   {
     "id": "news-19531230382c",
@@ -3321,9 +3387,9 @@
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZi1kSUFadjFOa2tJSkhHN2E0R1F3azBSN215TS1PTExNZXUyODN4R0lfNVNlY05QSnNPeDQwaUJ3eWNRYkR3V211WWVlUXQ1ZklaTDNxdUdHM1hMVTRVcUR4NEZ6YjhaQVlGVFNYMW5yRkNLZV9qU3NFNm1TWkZ4dA?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-ea6eca92b4fc.webp",
+    "image_source_url": "https://ca.news.yahoo.com/cra-awards-12m-contract-subsidiary-212130779.html",
+    "image_credit": "Yahoo News Canada"
   },
   {
     "id": "news-de9996fafcab",
@@ -3697,9 +3763,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVEwU01sN2VjRDlqOXdjT1V3R1lHNXhtV2ltbkdlMHZSb0xpcjdlYjFqcU1hWTF3ZG92TTRHZTg1ZkMxaG9rZVhxMm5GcEhUZXpGM3I5VGhHdXB5cTdBVklPYzdoaDlYS0tieVhYVTFReVJkQlFWcnJhb09iZTljMGV4RjkzVm9pVlYtb2xIR2xLQVpaZTVyOVdTZXBkd1JyZjAzS3NvWkN2Qjhrb0ZKeWRQWnlHZjFYTFplTkJ1WmdTUllRZFFjaHEzRVFIV3BqR2t4dVk1MkV1MERRV2xTaFFHbw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-68c1ae6d8999.webp",
+    "image_source_url": "https://www.winnipegsun.com/news/manitoba/winnipeg-hosts-announcement-of-new-17-million-sport-boost/article_4aef6a2f-074d-48b7-be27-b9c9c44c8333.html",
+    "image_credit": "Winnipeg Sun"
   },
   {
     "id": "news-647c84241e24",
@@ -3825,9 +3891,9 @@
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ292VWZnTHpvb0p2bjl2OXFOdFJjUjEzYTBjdWxaLTVKc3RfY3RaLXNOQTRxMEFXeHBmVXI4QmZfRkNVazRGN1F2djRDNm5mbHlad1hyVmdrcW9HZnQzZ3hEVm9YaURRNnpmM2ZvcTlNcnJOYlprY3kxdm45TzQ1ZmNwZDlLV1Npa1J2UlFIRmZobXVvY2JOVEJob2tUd0ZycjE0R2diTWp1MlhHNXFHRl9mVjdQSVNqQVpadGZMWnZWTjNlU056WFRSSFNiVjRabnMxcXBkRDVfdnl3ZEJoQ216Z1JNdDVRX0NjQ09LdnNsbHV1eGlNM054TkNWcXRB?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-2577605b3e08.webp",
+    "image_source_url": "https://www.winnipegsun.com/national-news/health-canada-announces-6m-for-black-canadians-mental-health-addiction-supports/article_3b54a8b7-1993-4a66-a048-81a9ba179834.html",
+    "image_credit": "Winnipeg Sun"
   },
   {
     "id": "news-3082c44a5636",
@@ -4754,7 +4820,7 @@
       }
     ],
     "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=5kYUMf",
+    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=tgpWvF",
     "image_credit": "IntraFish"
   },
   {
@@ -5171,9 +5237,9 @@
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObk0zYTRPanVmMnROZThRTVZPUzJfR1B1WTVZR3h3MFZiaWxvcFV3bXhoOUJ5UFl1bGhmam40QVB0Q0dHdXR4RlNPel9Ud3puY25TRFQ4SkhIRjMxU2djLTdvZEcyTm1JUlVQaTFFa2d4aFd2djFRMmtlY2N0aTBSR2JRU1VYNHBndlZFNk56QnA5X1hwUGJTZU4xUTUzYkxaSnhrZFNSZGdMX2NySzVVSw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-0112e97c9338.webp",
-    "image_source_url": "https://highriveronline.com/articles/federal-government-invests-more-than-1-million-in-farm-safety-initiatives",
-    "image_credit": "HighRiverOnline"
+    "image_url": "/story-images/news/news-f310ee215ca5.webp",
+    "image_source_url": "https://ca.news.yahoo.com/extremely-difficult-job-feds-put-211453297.html",
+    "image_credit": "Yahoo News Canada"
   },
   {
     "id": "news-c241b09738bd",
@@ -5215,9 +5281,9 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFCdmx6cWQ3a3BFS2djQUkybTZiNUY2N18tdzYwcXRYb0V2M3VWdHZkZkxMbE5fNnBiM2c1VXl4bWRDVldxVGNzWUR3Y3ZrSTR0N0ZrX2lHR0YyUHFZR0tFbG5lMDc3bThaSm5vMFBvbnZSWHhFWGlPSW84ZU9iZElMSDdGZEpjWGpDb0xueHZGTDdjLVE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-e49f93489251.webp",
+    "image_source_url": "https://www.verticalfarmdaily.com/article/9874480/canada-invests-5-million-in-haven-greens/",
+    "image_credit": "Vertical Farm Daily"
   },
   {
     "id": "news-935cc3e8795f",
@@ -5351,9 +5417,9 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTVRRFJTMVFQWC1WaFU5OTdjMWtMeURFakQ5MmZCSFlrdElvbEZRdWZwMlM3MVBwdGlvN3ZLaXpVUXFwQVh5SlI4RzQ0Q2VNRWhneVhyQWRDX0pFLWtsdXhxVFd3ejBpaHBoYTkxM3dEMUJqc1hzTkp3eHd3RlZEQ21rcUZQQWtQcm54cDcwcEw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-c4625895fe3d.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-announces-27-million-175500640.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-15beea9f0e27",
@@ -5457,9 +5523,9 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2R2T2Y0RVdpNkFhd2l5NklLX1V3SFR0NmxIYmJxYkpwZnNZVTZ3cUdvcnhEZERCOTRwdWxEdzJ2bFM2MUIxcWdMMFhxaFFJX19CWEhFbHk3NGR1ZEs2Sk1zdDVJUlp4b2l4bUNxSk9xZ2JVMTY3TXp3a3N6cVI1SkFqeTRUT01LemdZaTE0SUlVSFJHOVNlcEMxbTYteHlo?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-2c5410b5ac82.webp",
-    "image_source_url": "https://windsorite.ca/2026/09/government-of-canada-invests-nearly-7-5-million-at-windsor-airport/",
-    "image_credit": "windsoriteDOTca News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-07c349ae8aa4",
@@ -5557,9 +5623,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzNiMTl2UlJyNFZ2SGRJSDhQX25ZZU1OV1ZSU3llS0ZWb3JKV25xanpOaEphenR0QzhkdXJ3cUJwWFB4VENVVDVvS0RhYnhQSmc4MjdTa1htSExDbXJNZmwxbTc5NlZjaDdZWnZSMUtJTEJVR0Y5VU5nMzZvdU40TF9YLTZaUFYzdmx1TEt1U1hMNm9ZcGQ4YjFLb01lWWkzNmdrbndXSHpWUzA?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-fc05078c77b4.webp",
+    "image_source_url": "https://www.stocktitan.net/sec-filings/ZTEKF/6-k-zentek-ltd-current-report-foreign-issuer-65b32e07a11c.html",
+    "image_credit": "Stock Titan"
   },
   {
     "id": "news-631c30f4a1ce",
@@ -5731,9 +5797,9 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZiaHJxU054TzAxczVCRGxrT3JGb1dxQ1haN082cmE0dFhJRmhWdnlfS0xQUHIzS2VHUE5zaU9YUEZVZ1pBdzAtTjJEUURJTGFRS2RpYU54Vy13d1hrVXR2aWxQam16X09jVHFCT25wNkQ1a2tFbV80OXVVVjQ1NFNsa19JMVdIX1M0OUhPS1RIT0lBdmRiQXF0eDFRa2tiMEN2dkltMjdtM005X3k4SXoxekVJejA1UkdDU29Waw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-e23dd591b170.webp",
+    "image_source_url": "https://www.stocktitan.net/news/FCSMF/focus-graphite-establishes-c-2-0-million-revolving-credit-facility-h907zghywimy.html",
+    "image_credit": "Stock Titan"
   },
   {
     "id": "news-e6db6a4ce809",
@@ -5809,9 +5875,9 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmdpOUxOUm9CX3FxOTQ5ZFBLc2VfbXN1Tk1DTUhRVDhoV1Q1UDBUM0NKOVU4SEZ0VXBHRktZWE5uS0FiMEpJaDUtS3NaMkZvTWRzS1FJQnFCem5DejBTdUxBN3lxa1o4OXlSRVdvWTJOazFsaGtKWVBwVWMwQlMwSFhrb3FGZHBxb1FGS3c0YldlQWQwY3lUNHdWYnFDUTJlOTRSMjVvbw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-487c004c998a.webp",
-    "image_source_url": "https://niagaraatlarge.com/2026/09/14/government-of-canada-invests-up-to-25-million-to-build-new-royal-george-theatre/",
-    "image_credit": "niagaraatlarge.com"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-0b0318ac53e5",
