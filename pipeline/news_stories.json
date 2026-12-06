@@ -218,6 +218,28 @@
     "image_credit": null
   },
   {
+    "id": "news-d3132999afce",
+    "title": "London receives $14M in federal funding for office conversions",
+    "summary": "The federal government has provided $14 million in incentive funding to support office-to-residential conversions in London.",
+    "amount": 14000000,
+    "date": "2026-12-03",
+    "fiscal_year": "2026-27",
+    "department": "Canada Mortgage and Housing Corporation",
+    "dept_code": "CMHC",
+    "program_code": "BGJ00",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "CBC",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rN1hMMm9aVFc1YVJrWnNyWnBfWU94WW92SElaeFo1aTBZblUxdVFCZ1c3V09XU2VRMjJGNzlmZmFfWEZiNlQ3Z1AwVl9PbWFrZm1GbkxsUmhsYXVrbS1zbTJLOVpkcU0telNtZkxOYU9xcW5E?oc=5"
+      }
+    ],
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
+  },
+  {
     "id": "news-3b821be62716",
     "title": "Carney's $1.6-billion Cohere deal sparks controversy",
     "summary": "A $1.6-billion deal involving Cohere has generated political discussion.",
@@ -367,6 +389,14 @@
       {
         "label": "Wisevoter",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFQ0UGotWlE3SUhDc29aOG9wQ1d5SG5Uak1USjN4WGVfNUFBaGljOG82R3FiNWx1UW5QTHUyY3ZpOE1JUUVsYUF1QW9MaXN5OXZCYUZZM3NBYll1bGppX2hreUlicFlQR3NERDNjang1RG51NHcwSUdXbEtDUW4wcXVsMFdTeEtDcHlWUG12QzJvRGxL?oc=5"
+      },
+      {
+        "label": "Oral Health Group",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXEyYmZSaXVtQVRldEQ1N1FVRno1WEgtUmVLVmZ1TFhTTl9oamxKZHZ5QWVTUEN6LUxWVjNmQTBWZEVuclpPV29kaEpYTEZBcE9fMnRwc1YxTlcyXzlKWFNwdE1vZHp5UHp3TktaMS1KZXBpSzh2TDZjdXNXTFF0RGt4Y19DY2lBN1RPSWxfc1pvTFhKRGVIY0NKRkhrMHBSZHFuQk04MXN1N2kyYXFBYjVpUW84bHBtcUlIa0psaEhpZGpjVUNWLU9IenBDYjlGaW1GNg?oc=5"
+      },
+      {
+        "label": "Castanet",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjFBZnAzTDNWVEoySndqczQwcTBJU1lIWDIxaDFmTGxWamVQTnBIdjRLQUN6c3NuelQ4d2NYaWFIU0pscEdibFR5Tnc5NGRqZjAyR040QUpvbWdscExIMmh6RVJqOE1QQThkc2RrcEdCYldXR0FVaTdtcl9nb1VaSWlFRTNSYlFNWm5SMXpNNmJrNU1MelJvWG5wdXRyUE8tQjNyTVd4VGJHdVhG?oc=5"
       },
       {
         "label": "The Hub | More Signal. Less Noise.",
@@ -1483,6 +1513,10 @@
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZTl1bS1vREdSdlBuSzdFLVlNTXJKcUM2OGZDTWF0azhTNWhpLWJoLWtpYkRHME5zTVRfSS1ZUkh1b3h5a3BXOU9JXy1ETTdRaldKcTk0a05lanZjc3g3RnBDeE5PSG9BSEZ4bnR3ZGtLN3lUVXhpUUxvdFpyUkFaOFNabXd3VzZ0ZWNiNElDQQ?oc=5"
       },
       {
+        "label": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWdUT1JxWldGcHhWSmd6TWhZME03MnBpemRwSnBFSGpvNWxUWHdCVVVUZUR3THVYbTZ0WjEySHNPcFFYbV9CY3hXTjVfSFZzSzRIX0RDekJlSmczb2dnZHE3LW1CS1czTHhaMTRTeGhzOG03UENma1ZNNGNvRGwyM0Vabmc0M3ZhRjYtOA?oc=5"
+      },
+      {
         "label": "Philippine Canadian Inquirer",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQV8tY1FHM0hVZTRuUjc3TmN3N2NYWVBCVGdWLW1qUzN4cmlKeVVUYnVnOV9hZW1ac1hHeFM4dkV6aGNEYnNFYXZscU93dDlFX0d3LUp1YloxeFJiVGR4d3UzN3FsVE0wMEtHazRST2xPRkhzLU0xQmhDaVk0SXpaalQtX184X2hTWUJpWmR0UHJzTENqdkRVcnJBYnlfV3Q5S0pxRl9XZEEtTGR4NG1RZkV2LWhaUUZpV1dF?oc=5"
       },
@@ -1591,9 +1625,9 @@
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcklCdVZraDZKQ2otVllERDV4WHBWbTFTTHVzN29JMUQ0Z2JPX1ljR0k4aG1Xb2t5VHhSXzRPa0FLMnBDcTVTWUZBN0EwM0ZRZnlTYmU3SmJQOWszb0ZRYllRMHBkS3lNRWJza2IzNWIxSlpiNXptRk9maS0wc1dxaWxsZHFoX1pzQ0JOazc3d0hUaEZWZGVPeTFndDJ4TTBCdDdDTUNIYzA3WW5nRUtJZw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-b0c7e8b6adc6.webp",
-    "image_source_url": "https://www.seafoodsource.com/news/canada-continues-investment-in-atlantic-salmon-conservation-with-cad-10-million-grant",
-    "image_credit": "SeafoodSource"
+    "image_url": "/story-images/news/news-6db47ef8560d.webp",
+    "image_source_url": "https://www.ebmag.com/nearly-10-million-in-funding-announced-for-24-atlantic-canada-clean-electricity-projects/",
+    "image_credit": "Electrical Business Magazine"
   },
   {
     "id": "news-693979ffec49",
@@ -1613,9 +1647,9 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fWHFULWJyZU9VUUJtMWgxVTg5enZaWlo2bU1VcEwtQWpkTlRDSjVXOHhxMVd2THVVQXVhbGlrU1lwSk1pblJNaXl4bGpTXy16WXZ2WVJEY3ZRZ1NVZThSdWlWTFA3VGU2N0JsenZuZTBRMk9MeFE?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-693979ffec49.webp",
-    "image_source_url": "https://www.junonews.com/p/exclusive-rcmp-spends-58m-on-black-hawks",
-    "image_credit": "Juno News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-9ed3c7dbcf89",
@@ -1635,9 +1669,9 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZk5xODVCUy05WEVTenloazVFT1RyYUk5cXBUZE43eVhDQ2k4Q21KcXB6RjRaU29XSTFUY3NISXRLOWoxb2VDekJKeFJCcWlRWUFJYmFlTXhOd3BOTGJ3dFc4SEZJN25IZUZUSVRIOE4ta3NEcGFuZDN0MGNFTUdvaXNoN1pWcVljOVR3cjlzUVp2OEVSQmdXVTZzMnpLUQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-9ed3c7dbcf89.webp",
-    "image_source_url": "https://dailyhive.com/vancouver/canada-federal-budget-eastern-canada-bc-ferries-funding-criticism",
-    "image_credit": "Daily Hive"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-38982505c028",
@@ -1767,9 +1801,9 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWk4LVRnWHowbnZpV2FEYWZ1bnE3VjFBcklSNVVSUldMLXhKa2JmQTBnSWhGMkV4Z2F3ZmdBVmNJb04zcnhxb3UwSGxZWHVCV3d2RTR3RWF0MjBUXzBQLVk2emoxQ0VEYkNBb01VaXJROW9oZk5hYzBBazJWWXhuazB6NEt0SjZaSmdpR2NtbnNzRkVwbTJIQ2NERXQwSnJBRmc?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-3a76664dd5ec.webp",
-    "image_source_url": "https://ca.news.yahoo.com/ottawa-outlines-details-600m-cancon-162211857.html",
-    "image_credit": "Yahoo News Canada"
+    "image_url": "/story-images/news/news-9dc8ee6612f3.webp",
+    "image_source_url": "https://www.ctvnews.ca/politics/article/ottawa-outlines-details-of-600m-for-cancon-in-latest-budget/",
+    "image_credit": "CP24"
   },
   {
     "id": "news-a5fc8805ae48",
@@ -1815,9 +1849,9 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXBrMm1BMDRUb0JnNW9ybWhLcjRTVmV2U1dURXd3T2c3aUtWNEVWbnpIOTVZU2haQXdmQmhHZnJQdjYxRlpwMDRSVXJVUkpIZ1lnLXJzanVDZEh5bFBGaXZtd3lXUjNwUWowXzdEOVNIR0pIYzB1UWd5R25TYVZqbHVqV3UtV0FDazQzSkdUSXNMQzZGZzlrcXUwbVhnUzlt?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-8955523749ef.webp",
-    "image_source_url": "https://www.ckom.com/2026/11/08/regina-affordable-housing-secures-over-14-million-in-federal-funds/",
-    "image_credit": "650 CKOM"
+    "image_url": "/story-images/news/news-d34af2e50df5.webp",
+    "image_source_url": "https://www.cjme.com/2026/11/08/regina-affordable-housing-secures-over-14-million-in-federal-funds/",
+    "image_credit": "980 CJME"
   },
   {
     "id": "news-d3fafcdf8cd5",
@@ -1859,9 +1893,9 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGtCZzk2OGRWYnV1cEloNzJnRjFEUEV6ckV2X0FpV1lYSjBjR0RJNzFYblZpeGVXUWY3SUhydTFCSThMRV9lMllZZkd6LWMzNVU1VTFra01paHRGQS0ycEVoWlR4c3ZoZm5aU2pPSDdpNi1fNWJsSV9nU1M1TjkzX0FxM2lOdmtEYkp5Znc0VXFTNWlsWXlXa2FnbVA1T0ZjUGc?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-bca39b13bed9.webp",
-    "image_source_url": "https://ua.news/en/dovkolo-svitu/dokumenti-pokazali-kontrakt-kanadi-z-palantir-na-sumu-do-63-mln-cbc",
-    "image_credit": "UA.NEWS"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-4c1b564c8a0a",
@@ -1991,9 +2025,9 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmtTUS1mSzZtMU4xYmttNnRhZHBZNnR1c1ktcFZiYzVWYnZSeDU5MGFNRTVvc1lrV1pJQ3RVdDgwME1TT21HeVdjMmk1X1NxdEdSYjkzTnlIcHl6QWFNemFJWlhtWEp5dmNvX1M1UUVkNi1GZ2FGbjF5a0pBU3E3cnRhVWZoYTBsNm9MdWtPazluZw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-626ba01dd4a7.webp",
-    "image_source_url": "https://wisevoter.com/world/ca/2026/11/06/canada-invests-4m-indigenous-sport-budget-2026",
-    "image_credit": "Wisevoter"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-3dbca777e0c1",
@@ -2069,9 +2103,9 @@
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3k4OWdRYktvQnpvRnczb2gyQ1JXNkxlMTdXZ2NfdC1PMnRLSVBZdWJ0S1pwSU8tdzdzcjlIeWFDQ3UtbGFkd256dTRaZVFJMzVEcndKOE9VWlJRMmxjcHdma29VWnZ4S1VVT0ZpTXhkcGd0aEtId3l1bDN6MHlrVzZ6Yk0wMHVwTW1VUUxJemt2TVo1MHdzV1N2alRZS1c2UVl5bkJBZnpXODkxRnFXUGNR?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-53afdd7a1986.webp",
-    "image_source_url": "https://www.ctvnews.ca/ottawa/article/feds-to-spend-1-billion-on-digital-transformation-of-public-service/",
-    "image_credit": "CTV News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-75bcd096d1fb",
@@ -4898,7 +4932,7 @@
       }
     ],
     "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=vMcvVY",
+    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=jawego",
     "image_credit": "IntraFish"
   },
   {
