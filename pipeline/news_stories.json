@@ -22,6 +22,28 @@
     "image_credit": "The Daily Scrum News"
   },
   {
+    "id": "news-21b8418f732b",
+    "title": "Ottawa announces $900,000 for international sporting events in Alberta",
+    "summary": "The federal government is providing $900,000 to support international sporting events, including the World Juniors in Alberta.",
+    "amount": 900000,
+    "date": "2026-12-05",
+    "fiscal_year": "2026-27",
+    "department": "Canadian Heritage",
+    "dept_code": "CH",
+    "program_code": "BSF01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "WestCentralOnline",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGc0SjNUVGM5dDVqTVdKYzQtbjVrcmJLTnVvZmRseUdNeUdQUXMxMXVsSG9OMExfNkFPdE1QRjkwNkZwR2YwUW95ZERPeGlDQTZIVTBDa1FQbzBvd3NOOFNMa3JobGF6ampuc3dPMWpQU3lYZW41ZVVrbEp1aFFmV2lLUkVfRl9LUVB2RlotLS1iakc3cmFKYndwMHYwSzNXVUtTdUlQTW9NSDQtUUp6dnJpMWluYTN4ZWppdVJiUHNXMU9kTHJHS1M3dFduUQ?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-21b8418f732b.webp",
+    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-900k-for-international-sporting-events-including-world-juniors-in-alberta",
+    "image_credit": "WestCentralOnline"
+  },
+  {
     "id": "news-85fc2a891968",
     "title": "Ottawa renews $7 million for Women Entrepreneurship Hub",
     "summary": "The federal government has renewed $7 million in funding for the Women Entrepreneurship Hub.",
@@ -931,6 +953,10 @@
       {
         "label": "www.vanguarddefence.ca",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3NKZGUtbVkxc0RrN3Bpa2hNT1RmOVI4VzFJTVl5aVBiQXczRlZyWENLZVp1TnBNUjVJc29aRkZHODFOTDBvRzdJOWptMUU2cDFydWxJTXJmRkVXYTU3QVVXN3llX2NyVnp5aVpzSXFqcHVhVG1ucFo1blNfMm5aODZDYWVlcTVFbUpKcHdxNUZKazB3aEZ1SFR1VG1CZWlHMlVtbVlOYzg4NkJldktZZnN4SnFudVAwcTNTbVNXUkRhc2FYaDN0Wg?oc=5"
+      },
+      {
+        "label": "iPolitics",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1VvZFFkYmpDeUFVelJtaFdLTE5kR1F6OFJ6QTJac2cyR1B0Mndfd1c2V1V4R19nRUpWZ003NWwtUjNhYnA3em1meW9sZXNMZnJ2d09COXVyTjY0M2pxRjRhNDNGUDZJZy0zSTlFYXN5S2FsY0QzQmdkeDhRZzNmZEFPcFgxZDRiTS0zd0huTFJIb3NLczRsM3J5NVIxeWMxQTZCX18xWlJpZw?oc=5"
       }
     ],
     "image_url": "/story-images/news/news-057bcfe24bb6.webp",
@@ -1769,20 +1795,24 @@
   },
   {
     "id": "news-8955523749ef",
-    "title": "Regina affordable housing secures over $14 million in federal funds",
-    "summary": "Affordable housing developments in Regina received over $14 million in federal funding.",
+    "title": "Regina affordable housing receives over $14 million in federal funding",
+    "summary": "More than $14 million in federal funding has been committed to support affordable housing in Regina.",
     "amount": 14000000,
     "date": "2026-11-08",
     "fiscal_year": "2026-27",
     "department": "Canada Mortgage and Housing Corporation",
     "dept_code": "CMHC",
-    "program_code": null,
+    "program_code": "BGJ00",
     "source_type": "news",
     "level": "federal",
     "sources": [
       {
         "label": "650 CKOM",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1FWVF9GX2ZMMVVSX0tDVHB5OFUtb3pTLUVvM3BBdllyVmlVZWJkS0w1czAtTWROYmJTcFNGcjlmLVc3eFNGd1k2bWwwanFsTjVOa0NqQTh3b2EtbE5YYmpTZkdwcnRtWDRubndPVW5iOEZ5OGdMejZHUFZKd193bkgzZzYxbmNjNmppS0NsdGZwZUZUOExTM1NRRlc4RDhr?oc=5"
+      },
+      {
+        "label": "980 CJME",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXBrMm1BMDRUb0JnNW9ybWhLcjRTVmV2U1dURXd3T2c3aUtWNEVWbnpIOTVZU2haQXdmQmhHZnJQdjYxRlpwMDRSVXJVUkpIZ1lnLXJzanVDZEh5bFBGaXZtd3lXUjNwUWowXzdEOVNIR0pIYzB1UWd5R25TYVZqbHVqV3UtV0FDazQzSkdUSXNMQzZGZzlrcXUwbVhnUzlt?oc=5"
       }
     ],
     "image_url": "/story-images/news/news-8955523749ef.webp",
@@ -2825,8 +2855,8 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONDBLNGF4LXlVMkNYcVlJSnYwdFlJcUtNRm5SeDR0OGxuNEFLVjlzOGdIM01Md2c4OWhjb3JLTlZGbDdsTXBYOENNczVIN0t5eVZiMHRuYlRhcGUtVkRrUC1tUlUzc0RfbkwwbTF0bzY0YTBKVm92QjlfNWhneUFueFU3U1dKMC1xQWV4R0YtT25NMHdkLW80MHo0MDVQVGRFVjdIVFBqbEF5RzJJSkkzLU5mYmxxS3UwckxQR19Jbw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-4a56e22820e6.webp",
-    "image_source_url": "https://www.westcentralonline.com/articles/156-million-investment-aims-to-strengthen-red-cross-disaster-response-across-canada",
+    "image_url": "/story-images/news/news-d62f005c2fc5.webp",
+    "image_source_url": "https://westcentralonline.com/articles/156-million-investment-aims-to-strengthen-red-cross-disaster-response-across-canada",
     "image_credit": "WestCentralOnline"
   },
   {
@@ -2913,8 +2943,8 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmlYeGFvY21MZm1GekhCYi1NUHRrOEtlaUl5bjB4RjJodXdKcGRSdTVxWTVwUTcwUnpvX0pKbXJUNy03UkFBbm5Nekt2MFp2ZEhuUGMyT2Y2RjZnNkswd2pubjFfel9yeHdQcXZMNFltOTMxLWlIWXJENDVXcHp6Z2hxdXRJQkZwTDZBWXZyYTN0TW85alhjRTBPUFk3MXJ0TFNRSHgydFptQWR3SlV4ZFlsR2txWk8zV25XMkxOYw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-e4ac95709f14.webp",
-    "image_source_url": "https://westcentralonline.com/articles/ottawa-announces-192m-to-strengthen-athlete-safety-and-integrity-in-canadian-sports",
+    "image_url": "/story-images/news/news-d67eb6104ecc.webp",
+    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-192m-to-strengthen-athlete-safety-and-integrity-in-canadian-sports",
     "image_credit": "WestCentralOnline"
   },
   {
@@ -2939,9 +2969,9 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZmFnTU5CbmZfQkJXM3ZWVFJNMVJWaDFwQXQ1UWgxY3dlVlNYOFhlb3BFTmVILVlQeTQxV08tT0IyczFwM1JPX2tyNGtiWnNOM3h2clZTTmlWZjlsVzF6aFpucHcyUlYxdG82VUNLVmpJNE8xY1A2QTVDakluaEE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-007ee9a958e7.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-invests-over-190-154800532.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-997bd271f77d",
@@ -2987,9 +3017,9 @@
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX1hvSWNTMzhDaFdVbUNQYUhWWXltMFR0cE9nVkhwRFJILXc2dXlnbllXai1kckhVZzJEVGlJaHgxQ0RMcUQxaXRkVzFNTmFncDMwLVRsVEx2WllDR1RKTkdTTkpNS0tUZGpIc1E5V1d4Y0pYN09ncVdkbi1xNjFTei1jQUtzQmF6dGpnSF9aUEo0S2Uyd2Q5MFBRQjQ2Y2F3RDM4R2JYMVV0LTI2TFdOdG9yVXVFQmRmYnRqTWlqX0Jva2pqRjdLTWhmOFBTRmtmaXV3Z2xpVTBtSjh0M1htNE9ZYjBudUk4QVJJNXB0WDJRNWhKajdsTlZ6N1gxN2tUNWc?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-aca4d1f1377f.webp",
+    "image_source_url": "https://educationnewscanada.com/article/education/level/university/1/1224633/government-of-canada-invests-880-million-to-empower-the-next-generation-of-researchers.html",
+    "image_credit": "Education News Canada"
   },
   {
     "id": "news-ea4d7a3caf85",
@@ -3009,9 +3039,9 @@
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOclhiakNmcGhEZnJwV20zTEZVYXdXLWVlQWdVaDZ3RjExeEwwWjAzZEFlamJ1cjdzRjNRTVU3dUpERUtlcnl1VHNlSFFyYkJjT3RYVzVtZnN1bjZJYy15ZDQ3dkd0eXJMazdhc3I3ZjVnM2I0cC1uZzJpaks2ZGpvT3hsaUVHZ0NYSVp4SGp0RzdjdGNsN1J0RFB5WThxbzNnMEgtTnVHQnVOSDdISXFJV2EwVlczUU5FUkQ5SWl0RmRCNXRSV0J0OGxuMURwQUNFdGFhVFpUMzJOdk9wUjRWQ196NUtDcjRSQllDZ2lpU2FTV1F4RzJN0gH3AUFVX3lxTE5yWGJqQ2ZwaERmcnBXbTNMRlVhd1ctZWVBZ1VoNndGMTF4TDBaMDNkQWVqYnVyN3NGM1FNVTd1SkRFS2VyeXVUc2VIUXJiQmNPdFhXNW1mc3VuNkljLXlkNDd2R3R5ckxrN2FzcjdmNWczYjRwLW5nMmlqSzZkam9PeGxpRUdnQ1hJWnhIanRHN2N0Y2w3UnREUHlZOHFvM2cwSC1OdUdCdU5IN0hJcUlXYTBWVzNRTkVSRDlJaXRGZEI1dFJXQnQ4bG4xRHBBQ0V0YWFUWlQzMk52T3BSNFZDX3o1S0NyNFJCWUNnaWlTYVNXUXhHMk0?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-ea4d7a3caf85.webp",
+    "image_source_url": "https://www.manilatimes.net/2026/10/23/tmt-newswire/globenewswire/cfi-invests-nearly-8-million-in-research-labs-and-equipment-for-canada-research-chairs/2452838",
+    "image_credit": "The Manila Times"
   },
   {
     "id": "news-5dc3b0f200f4",
@@ -3053,9 +3083,9 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWFyeVdyc0lieVptaGNseFFqVEdBVTdLNHlBMUtSUTdveUR4U2tfWDkyVUM0TzhjdjZycXIxeEFUazVKU2RUZHlrTmJBanAtdTJZNVZsR2t6Nk9Bb2dEcHdOT1ZXVG9tZWZRbjRNOWFIaG1sSkF5dXdET3dscXNMeHVGMURjaXN6cE9mWGpiN25mVlozY2Q0eVJidTFrRjZBRWpkcmQ2MlE4SGJtcWpFQ2kxVE00R3VC?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-4828c428eb76.webp",
+    "image_source_url": "https://www.ctvnews.ca/atlantic/prince-edward-island/article/ottawa-spending-7m-on-pei-ferry-terminal-infrastructure/",
+    "image_credit": "CTV News"
   },
   {
     "id": "news-1228bb72dec0",
@@ -3107,9 +3137,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDBUMUowdThIVjlyNldocTNSemdZbklHU2JLQzJKekRmaGZfVHgxeUVKTU1kSFVFeG5fX0xQdVkya0otSDhZbkgyN0kwQ2pMRTF3SXF5SndBQlAycmRsUVVNQ0ZnUDdDM1pBeFJ2dW1KOUhJREoxVUZMLWQ1ZEdBWVQzcmFfb1FQdXYwNjhnbTUwd3d2LUI3Wk5mVEhnSjdaZF9HQTBwV2tkclFrb3h2RTdHTHZ0TFZTeGc4dl94NlhYcmFpQTMxQWhocDdCck56bjJFdXM5aEVHdVBLbEJHUA?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-ae02fb4e4a28.webp",
-    "image_source_url": "https://www.ctvnews.ca/politics/article/ottawa-to-announce-funding-for-60-national-sport-organizations/",
-    "image_credit": "CTV News"
+    "image_url": "/story-images/news/news-1228bb72dec0.webp",
+    "image_source_url": "https://www.ipolitics.ca/2026/10/22/ottawa-touts-new-era-with-60-million-in-new-funding-to-national-sport-bodies/",
+    "image_credit": "iPolitics"
   },
   {
     "id": "news-edaa8612c334",
@@ -3151,9 +3181,9 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXp2VVdGMHhlTVk5RFA5UW1LNGRjQjN3azRDZmFkdGtvM0NqUXFVc3R1aXI5Vld4Tlhaam4wbjhLRWpwbDV0MWcwek9nR0VnV180NHkzeFVDNTdUVjJRUE54NlplWU1RcktjS1c2Wkx0MWZzbWFqeXpIdlVMTTZGTUdwQWVnR2hYTWJyc0NKcWFqRE1nUXFz?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-d58b1c95e756.webp",
+    "image_source_url": "https://www.renewcanada.net/canada-invests-25m-to-support-saint-john-trade-corridor-project/",
+    "image_credit": "ReNew Canada"
   },
   {
     "id": "news-277f94595ccb",
@@ -3173,9 +3203,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSThaNktpaHlLWXhzdTUtZm1DQTNiNXh3Q21lRDV6b0drTDJnSXNsRUpmZHVpWEdyaEFMeXlpUnl5NHdNZHBMb1BwSi10eDd4NHd6bjczM0VNZzNIZkJ4TFJ0RkswSEZqS1F3ekNDRENUSmNXWUNZMXpEZmFrenF2SGtyZkwyQ2o1UGZLSjBRZTVxV19hYXh6d01Sa0NKTE12ZElvbnVFcjgweFE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-277f94595ccb.webp",
+    "image_source_url": "https://betakit.com/feds-reveal-breakdown-of-750-million-vc-funding-envelope-open-growth-vcci-applications/",
+    "image_credit": "BetaKit"
   },
   {
     "id": "news-f3015002d649",
@@ -3195,9 +3225,9 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOGdvRzFITGRZejE2ZlRBVlZKUzRmTUpvT3RZZ1ZyamdwdXpNZDRkLVZxZmdEeC1iMUhVTDdOZHVPWXZmVllkNVkzRmMxNnJQcjB1YXhoZXg4Zk5BcWVnMjhoSlZMLVRiYVhrWQ?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-f3015002d649.webp",
+    "image_source_url": "https://thelogic.co/news/growth-vcci-venture-funding-canada/",
+    "image_credit": "The Logic"
   },
   {
     "id": "news-37fbf8cae98a",
@@ -3283,9 +3313,9 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGZscGZYNWE3VmsxVnd4Rk0xeDA2eHM1aHZweEZiRUhaTGxCUkVsYXB0VGw2NmhtVGdtdHRwdm1HV1k4cklSNERQRElGNkpNUVBVUDJEUElrbEE4WXp0Ui12SWp0STlGNGpiaHNlVHQ2M2d5cDJkbUhxM2RLcTNIZzVaYk0xclk4OVdCbmwtVElpYjA?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-cfa58db429d3.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-invests-254-million-174200370.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-0f11d831ebfd",
@@ -3811,9 +3841,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVEwU01sN2VjRDlqOXdjT1V3R1lHNXhtV2ltbkdlMHZSb0xpcjdlYjFqcU1hWTF3ZG92TTRHZTg1ZkMxaG9rZVhxMm5GcEhUZXpGM3I5VGhHdXB5cTdBVklPYzdoaDlYS0tieVhYVTFReVJkQlFWcnJhb09iZTljMGV4RjkzVm9pVlYtb2xIR2xLQVpaZTVyOVdTZXBkd1JyZjAzS3NvWkN2Qjhrb0ZKeWRQWnlHZjFYTFplTkJ1WmdTUllRZFFjaHEzRVFIV3BqR2t4dVk1MkV1MERRV2xTaFFHbw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-68c1ae6d8999.webp",
-    "image_source_url": "https://www.winnipegsun.com/news/manitoba/winnipeg-hosts-announcement-of-new-17-million-sport-boost/article_4aef6a2f-074d-48b7-be27-b9c9c44c8333.html",
-    "image_credit": "Winnipeg Sun"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-647c84241e24",
@@ -3939,9 +3969,9 @@
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ292VWZnTHpvb0p2bjl2OXFOdFJjUjEzYTBjdWxaLTVKc3RfY3RaLXNOQTRxMEFXeHBmVXI4QmZfRkNVazRGN1F2djRDNm5mbHlad1hyVmdrcW9HZnQzZ3hEVm9YaURRNnpmM2ZvcTlNcnJOYlprY3kxdm45TzQ1ZmNwZDlLV1Npa1J2UlFIRmZobXVvY2JOVEJob2tUd0ZycjE0R2diTWp1MlhHNXFHRl9mVjdQSVNqQVpadGZMWnZWTjNlU056WFRSSFNiVjRabnMxcXBkRDVfdnl3ZEJoQ216Z1JNdDVRX0NjQ09LdnNsbHV1eGlNM054TkNWcXRB?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-2577605b3e08.webp",
+    "image_source_url": "https://www.winnipegsun.com/national-news/health-canada-announces-6m-for-black-canadians-mental-health-addiction-supports/article_3b54a8b7-1993-4a66-a048-81a9ba179834.html",
+    "image_credit": "Winnipeg Sun"
   },
   {
     "id": "news-3082c44a5636",
@@ -4868,7 +4898,7 @@
       }
     ],
     "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=J3G0Gm",
+    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=vMcvVY",
     "image_credit": "IntraFish"
   },
   {
@@ -5329,9 +5359,9 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFCdmx6cWQ3a3BFS2djQUkybTZiNUY2N18tdzYwcXRYb0V2M3VWdHZkZkxMbE5fNnBiM2c1VXl4bWRDVldxVGNzWUR3Y3ZrSTR0N0ZrX2lHR0YyUHFZR0tFbG5lMDc3bThaSm5vMFBvbnZSWHhFWGlPSW84ZU9iZElMSDdGZEpjWGpDb0xueHZGTDdjLVE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-e49f93489251.webp",
+    "image_source_url": "https://www.verticalfarmdaily.com/article/9874480/canada-invests-5-million-in-haven-greens/",
+    "image_credit": "Vertical Farm Daily"
   },
   {
     "id": "news-935cc3e8795f",
@@ -5893,9 +5923,9 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOclZBTTFmNDdyUEhuWHlVRXVERGV0bkJ6bVFhTVRnRlVsOXQxbVljSFRiaE44b2o5YnNDSE03eW9mOVZiWUMtc2Nkb2JOVEk2ZDNVZzdCS2llRjAxQXkyT0NqdWRFLXFpUkxxOXFOUXhwVFduSFpJSmpGZEw0X29wZU5yV1ctUDRYb2pDUjl5RDJiTk1LbWtTNmV3?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-90be672b6f02.webp",
+    "image_source_url": "https://api.ap.org/media/v/content/f9aa560d3f26bd5510984f14b1140c64?qt=64BShJ5ZqaeS&et=0a2aza0c0",
+    "image_credit": "AOL.com"
   },
   {
     "id": "news-fd6afce623fb",
