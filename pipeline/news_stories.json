@@ -1,5 +1,49 @@
 [
   {
+    "id": "news-a20571a29062",
+    "title": "Alert Ready operator awarded $5M federal contract",
+    "summary": "The company behind the Alert Ready system received a $5-million federal contract despite calls to bring the service in-house.",
+    "amount": 5000000,
+    "date": "2026-12-07",
+    "fiscal_year": "2026-27",
+    "department": "Public Safety Canada",
+    "dept_code": "PSEP",
+    "program_code": null,
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "Investigative Journalism Foundation",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTVKeS0ySXZkNFM1bFloLWFhT01CQ3NOR2pxcFo3YkVOZ3dNOXJSelBoQVlScHgwS0V6WTRwX2xzMWE4QUN6MG9lZjMzczgtVjRRYjAzNlZ6YW1RZmdwcGJQX2pYU2pkZlJaR0hLT3Z6X0FKQlNFeXdYVl9mYlRGVlV1dnhHazFqYUd1UHJITHJ1Z2x2c2pObmN5OHlmWFFyOGR0aEZGMVVqY2NtT3R3YmdoZnRIb1ZiVzhSXzU2ejI?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-a20571a29062.webp",
+    "image_source_url": "https://theijf.org/article/company-behind-alert-ready-awarded-5m-contract-despite-feds-being-urged-to-move-service-in-house",
+    "image_credit": "Investigative Journalism Foundation"
+  },
+  {
+    "id": "news-1c35a7e6856a",
+    "title": "Saskatchewan receives $1.4M to expand dental care access",
+    "summary": "Saskatchewan received $1.4 million in federal funding to expand access to dental care.",
+    "amount": 1400000,
+    "date": "2026-12-07",
+    "fiscal_year": "2026-27",
+    "department": "Health Canada",
+    "dept_code": "H",
+    "program_code": null,
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "MooseJawToday.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0lhSU5raWgxT3NFVnJVUXI5R3IxRGhFTllhMnFaNGtzaDdKbkJMaDZpMTBUN0VFbkpvZFNMY2o1Vm9hMm5MakE3LTZnamV1RGppUFp4Tm9pbEhrb2tXcW5Xcjd6OGNKaDZKY3h0VUhtTnF5Xy05ekw1S01LemtlYms4UFZwTGdUS09QZzNVNmc2OEpQRm5BUHhsb0ZISGxScGFwaDJ3V3RYdHBVRTFOdEh3?oc=5"
+      }
+    ],
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
+  },
+  {
     "id": "news-4d48d48dd383",
     "title": "Ottawa launches $100,000 funding incentive for sport organizations",
     "summary": "The federal government has launched a new $100,000 incentive program to help Canadian sport organizations raise funds.",
@@ -925,9 +969,9 @@
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeDlNZllHdHY4Z2g2RnpCOGVsLW85eWk1SGwwdV9nMmJNTFlmM1pQRVF2bzFJeXMtbDRiMmQ0dHFvM2Q1V0prWkZ5TmR2LTdlSGVjRDZiV0prWS0tTW1sSTlMX3I3WkNPVHJTYWJGT25mSXZqM3RPT2JNUzZCRnlXME1VaXhnU1AyVnVLSEduZXdkRFhINkxZSUY1NXJYTTl2WGpRbGItWnFMbVhB?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-ca516fc6ad97.webp",
-    "image_source_url": "https://cabinradio.ca/322494/news/economy/mining/ottawa-spends-3m-scanning-nwts-drill-cores-for-new-library/",
-    "image_credit": "Cabin Radio"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-617d4440eae9",
@@ -969,9 +1013,9 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY1VKTzl4cnladFpwRnhRQmMyRHZGaU94Rk8xeDNpeU9VenFieURqZExZTS1zbW4ycWtWZm5hQTRaV29MQ0MxV3BhaG5YRlpHNGhOaUliN3NrSTVWbHpFOGNjOWhsQzZOZWRmZXlEZ0p0dHpHbVZjNVdwaGIxMHhDbEhBcW1HSlFnNEUzZUUwaHlUUQ?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-f875b1a051e1.webp",
+    "image_source_url": "https://dailyhive.com/vancouver/translink-cptf-federal-funding-provincial-matching-share",
+    "image_credit": "Daily Hive"
   },
   {
     "id": "news-057bcfe24bb6",
@@ -1677,9 +1721,9 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fWHFULWJyZU9VUUJtMWgxVTg5enZaWlo2bU1VcEwtQWpkTlRDSjVXOHhxMVd2THVVQXVhbGlrU1lwSk1pblJNaXl4bGpTXy16WXZ2WVJEY3ZRZ1NVZThSdWlWTFA3VGU2N0JsenZuZTBRMk9MeFE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-693979ffec49.webp",
+    "image_source_url": "https://www.junonews.com/p/exclusive-rcmp-spends-58m-on-black-hawks",
+    "image_credit": "Juno News"
   },
   {
     "id": "news-9ed3c7dbcf89",
@@ -1699,9 +1743,9 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZk5xODVCUy05WEVTenloazVFT1RyYUk5cXBUZE43eVhDQ2k4Q21KcXB6RjRaU29XSTFUY3NISXRLOWoxb2VDekJKeFJCcWlRWUFJYmFlTXhOd3BOTGJ3dFc4SEZJN25IZUZUSVRIOE4ta3NEcGFuZDN0MGNFTUdvaXNoN1pWcVljOVR3cjlzUVp2OEVSQmdXVTZzMnpLUQ?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-9ed3c7dbcf89.webp",
+    "image_source_url": "https://dailyhive.com/vancouver/canada-federal-budget-eastern-canada-bc-ferries-funding-criticism",
+    "image_credit": "Daily Hive"
   },
   {
     "id": "news-38982505c028",
@@ -1831,9 +1875,9 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWk4LVRnWHowbnZpV2FEYWZ1bnE3VjFBcklSNVVSUldMLXhKa2JmQTBnSWhGMkV4Z2F3ZmdBVmNJb04zcnhxb3UwSGxZWHVCV3d2RTR3RWF0MjBUXzBQLVk2emoxQ0VEYkNBb01VaXJROW9oZk5hYzBBazJWWXhuazB6NEt0SjZaSmdpR2NtbnNzRkVwbTJIQ2NERXQwSnJBRmc?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-aa580b1e8948.webp",
-    "image_source_url": "https://canadianinquirer.net/2026/11/09/canada-unveils-600m-funding-boost-for-film-tv-music-and-local-media/",
-    "image_credit": "Philippine Canadian Inquirer"
+    "image_url": "/story-images/news/news-3a76664dd5ec.webp",
+    "image_source_url": "https://ca.news.yahoo.com/ottawa-outlines-details-600m-cancon-162211857.html",
+    "image_credit": "Yahoo News Canada"
   },
   {
     "id": "news-a5fc8805ae48",
@@ -3596,7 +3640,7 @@
       }
     ],
     "image_url": "/story-images/news/news-08d2e3ddf011.webp",
-    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
+    "image_source_url": "https://westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
     "image_credit": "WestCentralOnline"
   },
   {
@@ -3905,9 +3949,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVEwU01sN2VjRDlqOXdjT1V3R1lHNXhtV2ltbkdlMHZSb0xpcjdlYjFqcU1hWTF3ZG92TTRHZTg1ZkMxaG9rZVhxMm5GcEhUZXpGM3I5VGhHdXB5cTdBVklPYzdoaDlYS0tieVhYVTFReVJkQlFWcnJhb09iZTljMGV4RjkzVm9pVlYtb2xIR2xLQVpaZTVyOVdTZXBkd1JyZjAzS3NvWkN2Qjhrb0ZKeWRQWnlHZjFYTFplTkJ1WmdTUllRZFFjaHEzRVFIV3BqR2t4dVk1MkV1MERRV2xTaFFHbw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-68c1ae6d8999.webp",
+    "image_source_url": "https://www.winnipegsun.com/news/manitoba/winnipeg-hosts-announcement-of-new-17-million-sport-boost/article_4aef6a2f-074d-48b7-be27-b9c9c44c8333.html",
+    "image_credit": "Winnipeg Sun"
   },
   {
     "id": "news-647c84241e24",
@@ -3927,9 +3971,9 @@
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVpIX2pVNk52bWxNcFJQYjk3d3RCN0poRmFJV2EyaWRqUjY1OFMtQ00tNzU5WUY3Q3dqZldMaTZvWXhGZnlrRzEyTzQyYnREaUVsMG9maGJXWUkxTmpYbUJSR3FTYVJUdEwxQ0RyYTl0VElsZEpoOFp1Vnl6a05WRHZ0cGl1b3NvVjZIWWtEV1lPQWRUNWhQanR0cG42M0l3cVBlMDNWZXpDQi1EbFFkRXU1d3FQdFktRUd6ckFFWkY?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-647c84241e24.webp",
+    "image_source_url": "https://www.winnipegfreepress.com/breakingnews/2026/10/15/a-generational-impact-from-playground-to-podium-for-years-to-come",
+    "image_credit": "Winnipeg Free Press"
   },
   {
     "id": "news-2d88f0959e84",
@@ -3949,9 +3993,9 @@
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR04xM21EemVBZnM0ZUFUQ243c0ZFcFlLVkFDU3FycldXZjZmQkVFZ1NGaXFIc2hCbS1YSFQ5SEhZSU5ySE10RWJBWl95aEdmMWY0X3d3TExXMGNKWmZIZmZrUWRSdkV4QjhrR21fdzZqaVZGLWJvaVptb2p0SGFnQlFwZXdJUFpBWndlX1JiRkl5UWpDU0d0NktwWDdSTElieTB6YlNwcUJjUG1yaFE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-2d88f0959e84.webp",
+    "image_source_url": "https://www.ctvnews.ca/politics/article/ottawa-to-extend-12b-in-funding-for-home-care-mental-health-services/",
+    "image_credit": "CTV News"
   },
   {
     "id": "news-2244fb9aa8d6",
@@ -4033,9 +4077,9 @@
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ292VWZnTHpvb0p2bjl2OXFOdFJjUjEzYTBjdWxaLTVKc3RfY3RaLXNOQTRxMEFXeHBmVXI4QmZfRkNVazRGN1F2djRDNm5mbHlad1hyVmdrcW9HZnQzZ3hEVm9YaURRNnpmM2ZvcTlNcnJOYlprY3kxdm45TzQ1ZmNwZDlLV1Npa1J2UlFIRmZobXVvY2JOVEJob2tUd0ZycjE0R2diTWp1MlhHNXFHRl9mVjdQSVNqQVpadGZMWnZWTjNlU056WFRSSFNiVjRabnMxcXBkRDVfdnl3ZEJoQ216Z1JNdDVRX0NjQ09LdnNsbHV1eGlNM054TkNWcXRB?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-2577605b3e08.webp",
+    "image_source_url": "https://www.winnipegsun.com/national-news/health-canada-announces-6m-for-black-canadians-mental-health-addiction-supports/article_3b54a8b7-1993-4a66-a048-81a9ba179834.html",
+    "image_credit": "Winnipeg Sun"
   },
   {
     "id": "news-3082c44a5636",
@@ -4253,9 +4297,9 @@
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnFMVThQNDE2YTZSMDlENktnSVZMZTZFdTFIUU1KOTAwdzN0eTQ1SUV4THRyX2ZZcThTT2ZpSHdHenRrdUpzc19GWExKUkJBajB2dm9GVWFBSFRuVTdjZkJVRVU5ZUQtMllyaXU0djJENXdBLUJtSmo5RGtTZlNQSFVmS1Ridi1Oc3BkWGxmTnpiTHFLTGt0eS1BV2Q5QklLNjlxWnBiZU9OQkdIdWVUWkVGNkpGM2Z2Q2xzZ045eXd5WFg0RnVyYS1ieFhQRlk?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-616a29b13b73.webp",
+    "image_source_url": "https://www.thecarillon.com/local/2026/10/12/government-of-canada-invests-up-to-2-million-to-develop-sustainable-fertilizer-technology",
+    "image_credit": "The Carillon"
   },
   {
     "id": "news-bba0d2a69dae",
@@ -4387,9 +4431,9 @@
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzFCUmZFOTZLYXZvWkZ5czNqWkZMTm9YMmxXQlh0dGVfcFlkdWFFOFVxTGpYdHJ3c2Y2RGFlMEpSUGVubjNGOXlxaWl6SmtCRmV6WlIxV3IyOHgxWF9fQmxFRTY4X1gtU2FxRjZMcHYzNjdQYy1HQnpmeVNQdHdiY0RmZkM4NjZmbWdrdGVxcXhBQTlISlhnTURjV1plblU0NWc3NW5UdU8xN2RW?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-8fcfa68b1e4c.webp",
-    "image_source_url": "https://chatnewstoday.ca/2026/10/07/canadian-forces-base-suffield-included-in-8b-alberta-defence-investment/",
-    "image_credit": "CHAT News Today"
+    "image_url": "/story-images/news/news-88a849cd23a2.webp",
+    "image_source_url": "https://todayinbc.com/2026/10/07/federal-government-announces-8-billion-in-military-spending-in-alberta/",
+    "image_credit": "Today in BC"
   },
   {
     "id": "news-4db42ff33698",
@@ -4483,9 +4527,9 @@
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORlgwb25qRmRmbTdGNzNNNThJZkRhWXlRSFJvNlljb28zTXc3V0NUMlItNlUzbTZuTWt0V0x6VzVQY2l0SVB0T3JWT3lqUmU3NEFxb1dycjZuM1lNRWJzVWV5aTEwUlRsc1p3OXFrM3FYLWdPZ1lZeVFkbE5SUUNXSk1pUGh0Zk8wSGhzcjB4SjNfRnRaMEdYSS1OMldtTnp4S0o4aXhCWVkyOEx3dkVZeDlzTkF1cXFnd3pzZ0ZRb3liY1FZLWpjdFF3?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-550e116b17df.webp",
-    "image_source_url": "https://www.ctvnews.ca/northern-ontario/article/ottawa-is-spending-more-than-20-million-to-kickstart-business-growth-in-the-north/",
-    "image_credit": "CTV News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-0115600630fa",
@@ -4531,9 +4575,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZlF0VFZ1MTZNTkJmbTZ6c1ZGUDlxWlkzRTVXckdzdlZremdnOWFsOEhZSmY3d1B2RENrdTJXRmI5LVhuOXBsc1VadGd0VGxmTHpkeXM4dFM2cndXYVlZdzNDX05WbG9zbUJ6aW1vZUVMSHQ5UGVWLUJHa0JORW1zUHB2REV3d3NlbGpFV3BWZnF5QXRoU1haSlpCZVFVOHRIVGdhWWljV0hKcHR5OTY0?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-bcc6992b0090.webp",
-    "image_source_url": "https://www.ctvnews.ca/politics/article/ottawa-northwest-territories-sign-51-million-health-funding-agreement/",
-    "image_credit": "CTV News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-e087d04d21b3",
@@ -4553,9 +4597,9 @@
         "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOGdXQ3hkZS1xSVBaei1NV2cwYmgtdEJnM1UxYUhpZDZOek5nSFIxZHVMZGw3OEpOV19HOVVsOTkzTmZYd01IU21jOElLWlRiT1hRNTcwXzZvYmxJRmVJTlI2dHR4ZDdrbWxFV3hrQkJHeWdiWHVOaW54dU1tOGwySHllWDRFVWY3Tk5uVUxxZmZjaURRdnJRdmdkNElwWm5XTmFUXzhSTWFIQzhrS2FabWY0MV9DcUpBVXJyQ3gzdk5FUkdMdC02RHNoMFJRRlVaallPSFNTV0RoNjdsblF4OWYwOEZfS3R6NU9QYjlZUWpyMEk5cTNKS0ZtVQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-e087d04d21b3.webp",
-    "image_source_url": "https://www.hilltimes.com/2026/10/04/fintrac-redacted-details-for-26-7-million-in-contracts-since-2021-as-watchdog-warns-there-is-no-oversight-over-disclosures/515071/",
-    "image_credit": "The Hill Times"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-bef811e8b8e4",
@@ -4961,9 +5005,9 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNm1oVk1vZXNGWVp5aktkS01QUGI3bWNiRjNTRjIzd1FiWm5jQWRvYzB0emhYc0w3QUMtdGVsTXRYNmNINVBNT0dkSlJBdGNabklnSG8yTURlVExRMW91SlRHdTZST1BzYXlJeXJTXzNkMUhpSzlwTGsyS3YtRnRPblJaX2NLc2Q0MUFTRXZOWnhZRHdncXl2QWtUQVJSamlUTlcwSno5bG5KUDVPNlFrcGgxZ1ZGUWF4V2p2NUtxbS1XS0VkS0E?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-ec12e7d9d9ae.webp",
-    "image_source_url": "https://www.intrafish.com/fisheries/canada-to-expand-fisheries-enforcement-with-drones-new-officers-under-845m-plan/2-1-2051357?zephr_sso_ott=feVrm9",
-    "image_credit": "IntraFish"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-42d81134b623",
@@ -5089,9 +5133,9 @@
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUFYZVpHaXVzM2lTb2hPYjVkbnh1U0ZBNUJvcUlBTzVUdHN0aGU4OFdBQmtPSGZkcTEwMTNwX1NlMFpvYTd1Z2tJWlZEaGc4Z1FsRmJWdkRsVHl1QVRXMndHckZYRVFhZldJaHRDODBqTlI1YW0yUXlfUlRydGlkZGtuUE5ySldVTUdDZlZZdlk1Rk1GbkpRWkQwSzNzUWdGejJN?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-3ece593ee56a.webp",
-    "image_source_url": "https://kelownacapnews.com/2026/09/28/kelowna-international-airport-receiving-22-4m-from-federal-government/",
-    "image_credit": "Kelowna Capital News"
+    "image_url": "/story-images/news/news-74d5b2562e3b.webp",
+    "image_source_url": "https://canadiandefencereview.com/canada-invests-22-4m-in-kelowna-airport-aerospace-infrastructure/",
+    "image_credit": "Canadian Defence Review"
   },
   {
     "id": "news-54680293248a",
@@ -5215,9 +5259,9 @@
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWJGQnFNM3NTcU9FV0dWOGZuNXhTSm9jakxvb1RlS0owNGRzUmJDc0twbVBWbGtjbG42ZVZ0bzQxYUpFZDdoT0NxTTRYeWl4cm84YVJjNU10a3lUNDB1Vm5vOE1mYVhuZzMxN0xIc3FtLWN5cmhnSnptQTEzRG12dnRFdVpEOVBGeE9iRTZ0WHMxeHlTNTFZQ180a0JtRVpFOHluR3RmTy1NTENyaHYwYlNreFowTmpJOXU0dlBQN3JwU2RVNjF1RzBuMXltT3BFdVE?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-1ea76d425f6a.webp",
-    "image_source_url": "https://www.netnewsledger.com/2026/09/24/canada-commits-82-million-as-oceaneye-alliance-secures-339-million-for-global-ocean-monitoring/",
-    "image_credit": "NetNewsLedger"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-ea665235c5a4",
@@ -5333,9 +5377,9 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3RtNFFWTTRlc25zM1VDdXA4Rkh2TU1PUE9GVDB3VUFpVUo0dVI4cWpGeTB4S2hjazhoeXdZdGlvczJLZVBMcFNsRTBtYUFXcEVtb1N4V3pYai1Jd3FZRi1IN0M1dmJaOENTWXZuWFB5OVpBYVRfal9UWW50MVZlMkhLeU9GVXF2UkE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-700782369658.webp",
+    "image_source_url": "https://www.junonews.com/p/feds-launch-new-135-million-program-for-black-canadians",
+    "image_credit": "Juno News"
   },
   {
     "id": "news-a29026e981c1",
