@@ -20,6 +20,15 @@ class ImageSourceTests(unittest.TestCase):
         parser.feed('<meta property="og:image" content="https://lh3.googleusercontent.com/logo=s0-w300">')
         self.assertIsNone(_image_url("https://news.google.com/articles/example", parser))
 
+    def test_encodes_spaces_in_image_links(self):
+        parser = MetadataParser()
+        parser.feed('<meta property="og:image" content="/news/NR-Amherest _BCSF-EN.png">')
+        self.assertEqual(_image_url("https://example.com/story", parser), "https://example.com/news/NR-Amherest%20_BCSF-EN.png")
+
+    def test_unusable_image_link_is_skipped(self):
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertFalse(_download_image("https://example.com/bad link.png", Path(directory) / "bad.webp"))
+
     def test_safe_story_key_is_stable_and_path_safe(self):
         self.assertEqual(safe_story_key("News/ABC 123"), "news-abc-123")
 
