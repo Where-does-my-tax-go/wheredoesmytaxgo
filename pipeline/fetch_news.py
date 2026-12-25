@@ -12,6 +12,8 @@ import argparse
 import html
 import json
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -31,6 +33,12 @@ QUERIES = [
     '"Public Services and Procurement Canada" contract',
     'federal funding announced million Canada',
 ]
+
+
+# Google News refuses searches (429) when they come too fast. Pause between them, wait and retry a refused one,
+# then skip it: articles from the other searches are kept, and later runs look back far enough to catch up.
+PAUSE_S = 5
+RETRY_WAITS_S = [15, 45]
 
 
 def rss_url(query, days):
@@ -69,6 +77,25 @@ def fetch(query, days):
         }
 
 
+def fetch_with_retry(query, days):
+    """All articles for one search, or None if Google News kept refusing or stayed unreachable."""
+    for wait in [*RETRY_WAITS_S, None]:
+        try:
+            return list(fetch(query, days))
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500:
+                raise
+            problem = f"HTTP {e.code}"
+        except OSError as e:  # dropped connection or timeout
+            problem = type(e).__name__
+        if wait is not None:
+            print(f"  Google News unavailable ({problem}), retrying in {wait}s")
+            time.sleep(wait)
+    # ::warning:: shows up as a yellow note on the GitHub Actions run, without failing it.
+    print(f"::warning::Google News unavailable ({problem}), skipped search: {query}")
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=30)
@@ -78,15 +105,26 @@ def main():
     seen = {a["id"] for a in articles}
     before = len(articles)
 
-    for q in QUERIES:
+    skipped = 0
+    for i, q in enumerate(QUERIES):
+        if i:
+            time.sleep(PAUSE_S)
+        found = fetch_with_retry(q, args.days)
+        if found is None:
+            skipped += 1
+            continue
         got = new = 0
-        for a in fetch(q, args.days):
+        for a in found:
             got += 1
             if a["id"] and a["id"] not in seen:
                 seen.add(a["id"])
                 articles.append(a)
                 new += 1
         print(f"{got:4d} found, {new:4d} new  | {q}")
+
+    # Every search refused: fail, so a lasting block doesn't look like a quiet news day.
+    if skipped == len(QUERIES):
+        raise SystemExit("Google News refused every search")
 
     articles.sort(key=lambda a: a["published"] or "", reverse=True)
     OUT.write_text(json.dumps(articles, indent=2, ensure_ascii=False) + "\n")
