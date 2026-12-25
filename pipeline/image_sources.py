@@ -5,10 +5,10 @@ The fetcher intentionally accepts only HTTPS image URLs, caps response sizes, an
 failure as a missing image so story generation can continue.
 """
 
+import http.client
 import io
 import json
 import re
-import urllib.error
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
@@ -113,7 +113,8 @@ def _image_urls(page_url: str, parser: MetadataParser) -> list[str]:
     for key in ("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src", "image_src"):
         raw = parser.meta.get(key)
         if raw:
-            candidates.append(urllib.parse.urljoin(page_url, raw))
+            # Some publishers leave spaces in image links; urllib refuses those unless they're encoded.
+            candidates.append(urllib.parse.urljoin(page_url, raw).replace(" ", "%20"))
     return list(dict.fromkeys(candidates))
 
 
@@ -143,7 +144,7 @@ def _download_image(url: str, destination: Path) -> bool:
             data = response.read(MAX_IMAGE_BYTES + 1)
             if len(data) > MAX_IMAGE_BYTES:
                 return False
-    except (OSError, urllib.error.URLError, TimeoutError):
+    except (OSError, ValueError, http.client.HTTPException):
         return False
     try:
         with Image.open(io.BytesIO(data)) as source:
@@ -187,7 +188,7 @@ def cache_article_image(article_url: str, story_key: str) -> dict[str, str | Non
         if not destination.exists() and not any(_download_image(url, destination) for url in image_urls):
             return empty
         return {"image_url": f"/story-images/news/{destination.name}", "image_source_url": canonical}
-    except (OSError, ValueError, TimeoutError, urllib.error.URLError):
+    except (OSError, ValueError, http.client.HTTPException):
         return empty
 
 
