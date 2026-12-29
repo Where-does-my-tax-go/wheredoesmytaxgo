@@ -44,6 +44,28 @@
     "image_credit": "NanaimoNewsNOW"
   },
   {
+    "id": "news-2b443c14e897",
+    "title": "Canada advances $10 billion military base expansions in the North",
+    "summary": "Canada is moving forward with $10 billion in funding to expand military bases across northern territories.",
+    "amount": 10000000000,
+    "date": "2026-12-24",
+    "fiscal_year": "2026-27",
+    "department": "National Defence",
+    "dept_code": "ND",
+    "program_code": "BUS02",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "CTV News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGpaTmJqaHJnSi1kRktyOEViNW1XX1BSbjdkUGx2LWp3VEMteG5UWjI2Z3RNX2V3LXJQLTgzaXpCd1lhZHdTRTJjSzFKQU9reU8waTg5N3ljYnpOX3QwdjJWMzVGT0plUTZFam84eUFlLXJmenctXzdxYXJPUmJhT2pIRklxMkVCdERSazFIRk5Lb2F6Y09tWEQzUDhaQ3Y2X2dv?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-2b443c14e897.webp",
+    "image_source_url": "https://www.ctvnews.ca/vancouver/article/canada-advances-10b-in-arctic-military-base-upgrades-in-nwt/",
+    "image_credit": "CTV News"
+  },
+  {
     "id": "news-2ce3ebe28b5c",
     "title": "PacifiCan invests over $389 million in 2026 for B.C. businesses",
     "summary": "PacifiCan invested over $389 million in 2026 to strengthen businesses and communities across British Columbia.",
@@ -65,9 +87,9 @@
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUlNS3dMc2ZSQVZHWEFheThUdERHNi1tUW84Z3UydFZ3TmRRRm9pYWZXVzZZaUtPdU9Ld1ZuTFI1RzhybDVrd3U2X25NcGc3cm5aRldjUFpneGpSTzdoMUZuQ2Zra1dFRlZQVkI3MXJ2MjZHYi04Njd3ZUlsRWU2cUx4NTVvSTNPZXJVMnpMaWNoNFBPMVBObTY2TjZFN1R5LTNZUlY0aGdsUzFKakhtNGhXUlNkak5UY2Q2TTJxVGhiTDhJblprQ0pwNF8?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-849a8aa31869.webp",
-    "image_source_url": "https://ca.finance.yahoo.com/news/pacifican-invests-over-389-million-164100497.html",
-    "image_credit": "Yahoo! Finance Canada"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-c59d6128a217",
@@ -93,14 +115,14 @@
   },
   {
     "id": "news-53e9221a84fd",
-    "title": "General Dynamics wins $202.7M in DND ammunition contracts",
-    "summary": "General Dynamics has won $202.7 million in ammunition contracts from the Department of National Defence.",
+    "title": "Canada awards $202.7 million in ammunition contracts",
+    "summary": "The Canadian government has awarded $202.7 million in ammunition contracts alongside ongoing RCAF Global 6500 testing.",
     "amount": 202700000,
     "date": "2026-12-22",
     "fiscal_year": "2026-27",
     "department": "National Defence",
     "dept_code": "ND",
-    "program_code": null,
+    "program_code": "BUR02",
     "source_type": "news",
     "level": "federal",
     "sources": [
@@ -161,9 +183,9 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGhNN2VOZUp3ZjJuOE9fc2diQXNfbDRiaDVCamRZXzZJZ2YzM1BlVTE1R3h4YzYzWkRfUlhYb1hFS0JJSDZ3TDNwZllTb2FMUUVEZFI4SjRmMUlsNGw0MzAzZjZLS0VpRW5NdEx3dFNmak14dnFNLVNFZk1pRmYzbkdpeEd0VTZoekx0R2FuLXhjc0NHbEFWY09hVjhuYmZXNmg3bVpaYUhzRG1YWmx1aE93MzIzUllxQVdr?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-a879dfd760aa.webp",
-    "image_source_url": "https://toronto.citynews.ca/2026/12/21/u-s-approves-sale-of-16-black-hawk-helicopters-to-canada-in-1-8-billion-package/",
-    "image_credit": "CityNews Toronto"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-e42c2af74a2d",
@@ -623,9 +645,9 @@
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSlpUNTBZdXdfeGwwZ0w5YW0zVDNUQldOWnhMZWN5NFM4QV9rYk9YTXh6b3M5ZXBPdC1TVFBla2o3c0hpNmZkM2xpelc3OURiQkF5RHF3V2p6T0pWbU05enBuZzFxVnBfOXozLTlQcFRndmR6bjRnMXlpQ2NhYzBFb0lNZHN6d1hwMndKejYtR0ZoWkxuclBhNzBDaEQzcG8yWWZWWi1ZY1dTYmo4VzNTLTE2MHNNUnlhYzVDWjFNOUJLVGZ4djAxVnR3?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-31d72fea289a.webp",
-    "image_source_url": "https://turkville.ca/en/news/14-8-million-in-support-announced-for-youth-mental-health-in-canada",
-    "image_credit": "Turkville"
+    "image_url": "/story-images/news/news-63954fb1d9fb.webp",
+    "image_source_url": "https://westcentralonline.com/articles/federal-government-invests-148-million-to-expand-youth-mental-health-supports-across-canada",
+    "image_credit": "WestCentralOnline"
   },
   {
     "id": "news-2831c96dc75d",
@@ -669,9 +691,9 @@
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzFNYUJLQTJZeFd3REVWZjA0ZHNvN2ZXNHp5RTRIT0ZGSFY1cHBtZGxjc29JUEVpaHBnYWtvOF9oWXNZelBDSzNmZUtjU2ZPQVQwd2tERXRqMHpHVnBIdDR2emhaVGI3Z3VFY1lSYVBtMldjaUh1aDRvN3FWdzV5N3pHY2JYWG55YWJlaHc2djA3UW50eHBmTHg3ZGtmT0twQzlmM2phbzVfN0Y3d2VHRFY5R1o3d2FNOTl4bzdn?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-2831c96dc75d.webp",
-    "image_source_url": "https://www.northernontariobusiness.com/industry-news/manufacturing/ottawa-invests-up-to-315-million-for-study-into-new-beam-mill-upgraded-plate-facility-13132238",
-    "image_credit": "Northern Ontario Business"
+    "image_url": "/story-images/news/news-3ea9ee879152.webp",
+    "image_source_url": "https://www.ctvnews.ca/northern-ontario/article/feds-announce-315m-to-fund-design-of-two-major-projects-at-algoma-steel/",
+    "image_credit": "CTV News"
   },
   {
     "id": "news-01cbf55776f2",
@@ -695,9 +717,9 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0FWbVZGbnFtZWY0WmJ2QWxaYTdYdTNiOFFPSmtIdjVVSUpBQkdNYTZETzRZRkJIdk1aaV9KeC1MZk9wQXI5d0I3ZWZMOHZZLWh4d2p5VjBfWDlaVktlbVJBX24ybXVCU3E4MFh5T2pQQzFKZFVpcWNGRE5mR2luMmh6VnQ0X3NxVzFyZGtIZVlRekdCdmdfRVBXWVZrc25Ba1p5NmhFSU1YbHB6Y19FeWIxU3dsd2xEaWc?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-01cbf55776f2.webp",
-    "image_source_url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/25m-federal-investment-announced-for-vancouver-island-pool-replacement/",
-    "image_credit": "CTV News"
+    "image_url": "/story-images/news/news-d21e5054e888.webp",
+    "image_source_url": "https://canadianinquirer.net/2026/12/16/protesters-disrupt-25-million-crystal-pool-funding-announcement-in-victoria-2/",
+    "image_credit": "Philippine Canadian Inquirer"
   },
   {
     "id": "news-d39b1d17b219",
@@ -901,9 +923,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQWWNuaGhGNWtvS3NiZVg0Z1o5UlYybm1WTHpSRVFQRkd5TnV0cUc0dTM2QVlMTjdKcm1FOXFsNkxUSEo0NGJtak1rb3pFY2pLdkRXWkdZZnVtcHF5bFVrV2RXR2JJOGQzbk1zbFhqZzd1c0pvVEd6ZHVVWUVZeE9GOVpseGE4VHdHUFRiMHRWVEZJcEZQSkFNQ3M2Szl5NVU1eGV0dmRfM0dOem9WclZUajR3ZVFrR2s2TlQ5d25yTEhYTW9jZzVqbmxyV0xaY1BEd2Y0S19QQjRaclZjeTIyTEZXSzRLUklxYTliRldkb09pczJPZlpMX0NmS2Z2YndPWUhtYkE5ZXJhN1dHUHBsWm1PUmdZclpXOTJUd0IwX2lWcW84dDByQ2xkS2Z4NXM?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-05e93f18d3f0.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/y-nonhchia-indigenous-services-canada-211200944.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-1b702110c13d",
@@ -1033,9 +1055,9 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY3B0cV9nVzVNdlZobXlfcTRycVE0QXR1ZWhHcjMxRy1CQ2pBVUtySklOZmVsbU1wWUsxUjlkRXJUdzliT1dlc3BXYW85LXcyaUZSOXJRMnZ6RDVHYkRHT2lWTWQ4TE5OVlo4SVRyZ1hqRVNRSGJKTElXLUoySktxNEphNXVjLXBOWmJ4ajV5dnZHcFnSAZgBQVVfeXFMUHNQWWhITk5LOWM0MDg5cENSTHF0Z0JVSW9vdEJZanJNamw3dlhsVWxkMFd3a0htcE5rUi1keHBSRjhIVi00VmNBNVBXVkpETWlHbHJZcHBVcnh1SWE2ODhxUmdSWTRCVlBKXzBucFN0T1pmQV9fUUdxQXZQcnQ4d0t5NFRHNGdZbG51cHpTM1NQUE1qNm5ndEI?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-82bd05dddd4a.webp",
+    "image_source_url": "https://defence-blog.com/canadas-mq-9b-drone-program-adds-54-4m-in-u-s-supplied-hardware/",
+    "image_credit": "The Defence Blog"
   },
   {
     "id": "news-b1b6b1ac75c8",
@@ -1143,9 +1165,9 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2JJeXRHVV9PeXRpNHlzX1libHpCd25mcWVOR1FpbldQakxRekxUQ1J4al9YQ0psdVljc1lBaXJyeTZEYjVuX0p5bGI5dnYxa3lXYzVDZGYxTzU2Ri1ORDVhYWozNkNacThmanM5bU1XSGp1Y1NST0NQcU9jRnBNbzBELXZPQkxIbHhGQXpsM3pnUHNVa3JzeF9xRmZTMERP?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-a35018ce1c4b.webp",
-    "image_source_url": "https://caledoncitizen.com/federal-investment-of-23-million-will-benefit-region-of-peel-businesses/",
-    "image_credit": "Caledon Citizen |"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-2d287d7a3598",
@@ -1191,9 +1213,9 @@
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORlV2R3BPUWtQTUszeklqN2FGMjR4aGJtSHpCQ2JuMnBEblkyd3U3U2FTdHkzZFhnNW1aRmtuMWhiN1p4cTEyaDhaTmROcFp1WkFDd1FyRGc1VGpyWUF4WXRHTEo0ME5ZZnZpcnV3MDNoM0p6ZDV1VDJDa1lTUkJVRlVsb2EyMWxPTF8zWE9yWWljeWotZnVpRmlBS0Eyb3drQWJWTGlPUUQzY1AyclRNbUdYZkRGckNqNmtUOFB5SUE?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-21f7dee6d210.webp",
-    "image_source_url": "https://ontariopost.ca/article/mark-carney-names-ontario-defence-manufacturer-a-strategic-partner-awards-nearly-2b-contract",
-    "image_credit": "ontariopost.ca"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-e4992876560d",
@@ -1306,6 +1328,28 @@
     "image_credit": null
   },
   {
+    "id": "news-4c22df7d2645",
+    "title": "Canadarm3's $1 billion contract shifts to lunar surface",
+    "summary": "The scope of the $1 billion Canadarm3 project has shifted toward supporting operations on the lunar surface.",
+    "amount": 1000000000,
+    "date": "2026-12-08",
+    "fiscal_year": "2026-27",
+    "department": "Canadian Space Agency",
+    "dept_code": "CSA",
+    "program_code": "BLM01",
+    "source_type": "news",
+    "level": "federal",
+    "sources": [
+      {
+        "label": "SpaceQ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LSkp4V05XZ3lCNlhMSFdXblVaNEpmODcyYXlDM2dPTnRjLUNNQXdodll6bXdOX0t0Q2F6N2lwY29hQnRaYjNqQ0hlUFlDcDg1WFNUTUtxY2ZYbVdReUlxN0JqdWx0Zw?oc=5"
+      }
+    ],
+    "image_url": "/story-images/news/news-4c22df7d2645.webp",
+    "image_source_url": "https://spaceq.ca/canadarm3-lunar-surface-robotic-arms/",
+    "image_credit": "SpaceQ"
+  },
+  {
     "id": "news-a20571a29062",
     "title": "Wuxly wins $5 million contract to produce RCMP general duty shirts",
     "summary": "Wuxly has been awarded a $5 million contract to manufacture general duty shirts for the RCMP.",
@@ -1331,9 +1375,9 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjUxcnRNODNaYTFWTzNZR0s0UG1GbEpRVXd4RENNOXZ1TTU1cDJpLWJkWVFmUlRnR0V0cTlLcWRYaTBIa1ZKY255d04wRG5qMjMtWWNVaV9va2M5cDVuSXNVQ0o2NlhWb19NX1ZzRkpzRmxkUjBMT2tqZjUwemVyR3FIampRSTQzX3NjTmxubnBrZjBabUdBaUVOcEs4QQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-a20571a29062.webp",
-    "image_source_url": "https://theijf.org/article/company-behind-alert-ready-awarded-5m-contract-despite-feds-being-urged-to-move-service-in-house",
-    "image_credit": "Investigative Journalism Foundation"
+    "image_url": "/story-images/news/news-b28195ef97dd.webp",
+    "image_source_url": "https://www.vanguarddefence.ca/p/wuxly-wins-5-million-contract-to-supply-rcmp-general-duty-shirts",
+    "image_credit": "www.vanguarddefence.ca"
   },
   {
     "id": "news-a152872e8eb0",
@@ -1639,9 +1683,9 @@
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaFpSUm5JczByOWJQdWEzXzZjVHlscWcwQjEzLWFIVXRxUTFLeXFnZ1Fsa20tV204VkpKZzNEcTdEcW5RTDVxdDZGYjN3eEd6OC12WV9VM1UzQWtUNHJ1aFFVa0R3OGJtZkw3bGI1V1RIZUdxekVEQkw0MmNOUzdYdUJueHY5WERsMWVmeXk1TnhrNm5WMzMyVGp2dmZsQlRqcWExVTlaM1NTMGlxM2ZuSDYtaGNELUVHdTNDd3hNNHdEenhRb0xRRDJKbTZma1A2Tk0xcGx0blV3Y1Fmek5JRWl3OVBoZw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-74160fe08dff.webp",
-    "image_source_url": "https://toronto.citynews.ca/2026/12/03/federal-government-unveils-60-million-atlantic-salmon-conservation-fund/",
-    "image_credit": "CityNews Toronto"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-fc821383796c",
@@ -1661,9 +1705,9 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0Z5MlAyNm9naHZOdDFuN3YxT285anpkc3I5NUhGQ2d3eGtIX0E1U3J0RVJtb3NmcXdlVzg1dFlqWnI1Z1FDTmY4SFYyZ0xYYkxhQzBpMW9BTjZKQ2NPSGdaWmNhaHc5UExoMjh3djdOeUtNWFpQWWx5NEtGNjJreHotTWxMS2E2NnRhQTJLVzhxOF8yd2NxUWl1Y3o2ZTllUHBXX0FYQUxkQ3ZFQjBkeVh4NjQ?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-fc821383796c.webp",
-    "image_source_url": "https://www.freshetnews.ca/new-westminster-receives-4-3-million-from-federal-government-for-active-transportation/",
-    "image_credit": "Freshet News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-7467680f8ef7",
@@ -2411,9 +2455,9 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazExVnV4cFUtTndIOEFlb09ta0xiLU5aMWxrMGVvZjBFNU9zWHlKQkZiYXRSTlVGcGlXbTQxeEw0Si1zdE1MNkw5ZVVsNC1WaUtrM0lkN1VEQzFoakt5VmNkQ3Nsc3VBY2Ewdm93eDZlZ1plZm5hcVhRM1BXTDhIalA4YTQ4TTVrRllTbTFZcHNnRi1Xal9jZTR6b0lrWTlCTC00ODh4emZveWgyTHo4dzBCZzh0aDJqZ2cwRkhiYw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-251f38876362.webp",
-    "image_source_url": "https://thinkpol.ca/2026/11/25/coast-guard-hovercraft-siyay-gets-8-million-overhaul-from-richmond-firm-to-extend-its-life/",
-    "image_credit": "thinkpol.ca"
+    "image_url": "/story-images/news/news-e1b748013926.webp",
+    "image_source_url": "https://www.vanguarddefence.ca/p/richmond-s-commodore-s-boats-wins-8-million-contract-to-extend-life-of-coast-guard-hovercraft-siyay",
+    "image_credit": "www.vanguarddefence.ca"
   },
   {
     "id": "news-680dd1384d8d",
@@ -3241,9 +3285,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnMyM3pUWW5vWmRLNmdQYllkYjFUeDhqR20wNGxhb3hSZHBkR3oyXzgxT0NXVjR6SnhWSjVTcEZtd1liTXVlQnJ1WW5vT2xtT0psWVlINnJ1MnBhaEY3RElIazdjZTl2VnNuZ21WbnNHeHo1bWdXQkxLMEZOWVk3Q3lEMXg2Y0h3dHJqS3NTRmFMYlExVGNLN0l4blpCU0ZVejQ1OWQycU53b05idUt3?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-d9689d0674b8.webp",
-    "image_source_url": "https://www.squamishchief.com/highlights/federal-government-invests-200-million-in-woodfibre-lng-expansion-13016317",
-    "image_credit": "Squamish Chief"
+    "image_url": "/story-images/news/news-d9c2b89fb414.webp",
+    "image_source_url": "https://www.mromagazine.com/2026/11/13/canada-invests-200m-in-woodfibre-lng-expansion/",
+    "image_credit": "MRO Magazine"
   },
   {
     "id": "news-cfb175755bf8",
@@ -3903,9 +3947,9 @@
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN1dHbWdnRlFibzRyTnVFV3U4c3JOTVlQcmRFQ01rYVByTHUyM3BvRHFpSmhPSEkzd3I4anpjVDlvSWRNdVN6emtYWnVxY0czRTlIUTA0MmFFLVRCaG1aTC1hMGdqMVQzaHZ1MmlwVklJN1ByVnhrQXY0eWRCX01TWEl4d0g5Z2pEYlNYUi1JeEl5RUpJZURfbGhSbXFzZGpCdGtjaXhtNlZjR09QekNNVnp5ZmVPTWsyQlh0bjlDcjluYlFYZWwtREpRYlo5M3lrUDBuOGlLQndTX0owMGE1RHk2dFV4QTY5c085SThwQl80Rjg?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-cc32caf096bb.webp",
-    "image_source_url": "https://www.aptnnews.ca/national-news/budget-2026-commits-32b-to-first-nations-housing-infrastructure-while-leaving-most-metis-inuit-pre-budget-asks-unaddressed/",
-    "image_credit": "APTN News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-e197ab69a735",
@@ -4117,9 +4161,9 @@
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80N2xEZEs0NEI4REp3VDZLOU1yYlYzanpOc21OWE1WMmlqQWdnZTNGVTIxWnlIMFI0RGRmVzVLX2tHRGVGSHo4VWdvZ0VoRGtuMEZlRU1aRXJsZmFGeGFVYXdRRzJLSEIzWjY2Ty1Oem9ELV9LakdLNjdoR3g?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-899b75307f99.webp",
-    "image_source_url": "https://www.junonews.com/p/feds-21k-limo-contract-chinese-minister-visit",
-    "image_credit": "Juno News"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-1f94651d7ed4",
@@ -4151,9 +4195,9 @@
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVVRKODJ5SDRQT3FJZ3g5aHdCdnNIZ3BTcFZpNy0yVnBuc194aFlUZ2hsd0NHZFpLUXNfdFFKdnRFYVk0dXdJWFpOQVN3WDkwQTFkZGNLeHRDWmFsNVlUYXBILWpjRkdTTzhiQ3lsdEdVRjdrZU53ZUpzLXBIR2VYeTFPTkRjZw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-e375952e5d00.webp",
-    "image_source_url": "https://www.freshplaza.com/north-america/article/9888446/government-of-canada-invests-750-million-in-domestic-cea-growing/",
-    "image_credit": "FreshPlaza"
+    "image_url": "/story-images/news/news-1f94651d7ed4.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-invests-750-million-164500642.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-145353ce2b28",
@@ -4221,9 +4265,9 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX3lBbDlleXpKSTMwbXp6dFE3SDR6UDROZ0Z2cDhtOXRmcEJDd2NReTRFRzhBY3pwQWg4bzIxbHU4RkVQWWNfSy1CQVFOQmdfZ2p2RDFqZWp3WjFjdWg5Sno4dWdWZExWX2dIZTNwZWoxWEdVWXZnNmduTEhqbEEtV01xMmZsVXJDalJxYUtxYXRTT21DcWduNDVWRDZaUQ?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-ba0cce6d5166.webp",
+    "image_source_url": "https://www.winnipegfreepress.com/breakingnews/2026/10/30/north-end-sewage-treatment-plant-upgrade-ottawa-funding",
+    "image_credit": "Winnipeg Free Press"
   },
   {
     "id": "news-2218c4649dbb",
@@ -4601,9 +4645,9 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONDBLNGF4LXlVMkNYcVlJSnYwdFlJcUtNRm5SeDR0OGxuNEFLVjlzOGdIM01Md2c4OWhjb3JLTlZGbDdsTXBYOENNczVIN0t5eVZiMHRuYlRhcGUtVkRrUC1tUlUzc0RfbkwwbTF0bzY0YTBKVm92QjlfNWhneUFueFU3U1dKMC1xQWV4R0YtT25NMHdkLW80MHo0MDVQVGRFVjdIVFBqbEF5RzJJSkkzLU5mYmxxS3UwckxQR19Jbw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-d62f005c2fc5.webp",
+    "image_source_url": "https://westcentralonline.com/articles/156-million-investment-aims-to-strengthen-red-cross-disaster-response-across-canada",
+    "image_credit": "WestCentralOnline"
   },
   {
     "id": "news-4c3705c08ddd",
@@ -4715,9 +4759,9 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZmFnTU5CbmZfQkJXM3ZWVFJNMVJWaDFwQXQ1UWgxY3dlVlNYOFhlb3BFTmVILVlQeTQxV08tT0IyczFwM1JPX2tyNGtiWnNOM3h2clZTTmlWZjlsVzF6aFpucHcyUlYxdG82VUNLVmpJNE8xY1A2QTVDakluaEE?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-6a9cb3668d23.webp",
-    "image_source_url": "https://energi.media/canada/quebec-aluminum-investment-rio-tinto-alouette/",
-    "image_credit": "Energi.Media"
+    "image_url": "/story-images/news/news-007ee9a958e7.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-invests-over-190-154800532.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-997bd271f77d",
@@ -4763,9 +4807,9 @@
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX1hvSWNTMzhDaFdVbUNQYUhWWXltMFR0cE9nVkhwRFJILXc2dXlnbllXai1kckhVZzJEVGlJaHgxQ0RMcUQxaXRkVzFNTmFncDMwLVRsVEx2WllDR1RKTkdTTkpNS0tUZGpIc1E5V1d4Y0pYN09ncVdkbi1xNjFTei1jQUtzQmF6dGpnSF9aUEo0S2Uyd2Q5MFBRQjQ2Y2F3RDM4R2JYMVV0LTI2TFdOdG9yVXVFQmRmYnRqTWlqX0Jva2pqRjdLTWhmOFBTRmtmaXV3Z2xpVTBtSjh0M1htNE9ZYjBudUk4QVJJNXB0WDJRNWhKajdsTlZ6N1gxN2tUNWc?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-aca4d1f1377f.webp",
+    "image_source_url": "https://educationnewscanada.com/article/education/level/university/1/1224633/government-of-canada-invests-880-million-to-empower-the-next-generation-of-researchers.html",
+    "image_credit": "Education News Canada"
   },
   {
     "id": "news-ea4d7a3caf85",
@@ -4807,9 +4851,9 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0R6ekpHeC1xMWZJcmFSaFNjeHFhakhOTHZnRmszR2Y0ZWlUUHFqczVGZTNvZk1hRVZPczN2bHUwc0F3dWYwbWlETHJad1hmUGw3ZE5OblpOblpwYmYtdFNfVTV3c2RWTjhLTXFhWWk3T2JJQ01IS0ZWQTlzN2EyWm5yaTZrWTlUd1A4eUZpejMxZw?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-5dc3b0f200f4.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/government-canada-invests-additional-21-201100138.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-4828c428eb76",
@@ -4829,9 +4873,9 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWFyeVdyc0lieVptaGNseFFqVEdBVTdLNHlBMUtSUTdveUR4U2tfWDkyVUM0TzhjdjZycXIxeEFUazVKU2RUZHlrTmJBanAtdTJZNVZsR2t6Nk9Bb2dEcHdOT1ZXVG9tZWZRbjRNOWFIaG1sSkF5dXdET3dscXNMeHVGMURjaXN6cE9mWGpiN25mVlozY2Q0eVJidTFrRjZBRWpkcmQ2MlE4SGJtcWpFQ2kxVE00R3VC?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-4828c428eb76.webp",
+    "image_source_url": "https://www.ctvnews.ca/atlantic/prince-edward-island/article/ottawa-spending-7m-on-pei-ferry-terminal-infrastructure/",
+    "image_credit": "CTV News"
   },
   {
     "id": "news-1228bb72dec0",
@@ -4883,9 +4927,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDBUMUowdThIVjlyNldocTNSemdZbklHU2JLQzJKekRmaGZfVHgxeUVKTU1kSFVFeG5fX0xQdVkya0otSDhZbkgyN0kwQ2pMRTF3SXF5SndBQlAycmRsUVVNQ0ZnUDdDM1pBeFJ2dW1KOUhJREoxVUZMLWQ1ZEdBWVQzcmFfb1FQdXYwNjhnbTUwd3d2LUI3Wk5mVEhnSjdaZF9HQTBwV2tkclFrb3h2RTdHTHZ0TFZTeGc4dl94NlhYcmFpQTMxQWhocDdCck56bjJFdXM5aEVHdVBLbEJHUA?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-3145818ec14e.webp",
-    "image_source_url": "https://ca.sports.yahoo.com/news/ottawa-announce-funding-60-national-162957438.html",
-    "image_credit": "Yahoo"
+    "image_url": "/story-images/news/news-1228bb72dec0.webp",
+    "image_source_url": "https://www.ipolitics.ca/2026/10/22/ottawa-touts-new-era-with-60-million-in-new-funding-to-national-sport-bodies/",
+    "image_credit": "iPolitics"
   },
   {
     "id": "news-edaa8612c334",
@@ -4949,9 +4993,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSThaNktpaHlLWXhzdTUtZm1DQTNiNXh3Q21lRDV6b0drTDJnSXNsRUpmZHVpWEdyaEFMeXlpUnl5NHdNZHBMb1BwSi10eDd4NHd6bjczM0VNZzNIZkJ4TFJ0RkswSEZqS1F3ekNDRENUSmNXWUNZMXpEZmFrenF2SGtyZkwyQ2o1UGZLSjBRZTVxV19hYXh6d01Sa0NKTE12ZElvbnVFcjgweFE?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-277f94595ccb.webp",
+    "image_source_url": "https://betakit.com/feds-reveal-breakdown-of-750-million-vc-funding-envelope-open-growth-vcci-applications/",
+    "image_credit": "BetaKit"
   },
   {
     "id": "news-f3015002d649",
@@ -5159,9 +5203,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTExGUWZSTGhhZE5yeTdwOW5mSHRJMjktbVA3Tk5GUW9Yem1JLU5xbURpU3ZLSmJzQ0RHaHB3aW5aUGQ3Q2VVZm9fY3VrcnFkYWFuMXVpcGo1b09idkJQOWpxa25sZkpwN1V2eWg2eHdYek1vXzNaU3lsdWhHclBjR0tkX2NlZW9YenQyVzQ2bTVkeUJkaU83VGVJdXV1U1hvZlRKSTA2M3YyZw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-0aedd6b69904.webp",
-    "image_source_url": "https://www.discovermoosejaw.com/articles/112m-announced-for-saskatchewan-businesses-amid-tariff-pressures",
-    "image_credit": "DiscoverMooseJaw"
+    "image_url": "/story-images/news/news-938d55e4a6bb.webp",
+    "image_source_url": "https://westcentralonline.com/articles/112m-announced-for-saskatchewan-businesses-amid-tariff-pressures",
+    "image_credit": "WestCentralOnline"
   },
   {
     "id": "news-08f24b4a095e",
@@ -5278,7 +5322,7 @@
       }
     ],
     "image_url": "/story-images/news/news-08d2e3ddf011.webp",
-    "image_source_url": "https://www.westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
+    "image_source_url": "https://westcentralonline.com/articles/ottawa-announces-162-million-for-10000-ai-work-placements-across-canada",
     "image_credit": "WestCentralOnline"
   },
   {
@@ -5299,9 +5343,9 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56akVCUkk0c0hkR3Z6OWtXd3BFT2xjTFZZb3JzR1FldVpvQWFSdVRFUjRBa1g3clhseV93bEhCZ3FYRlg0R19GWS1rSFJXTXA5bTdXd0pLWFBJYUhUYkNMS2k4NVNhcE04dkxJWElQcFJwUFV4U0N2dzZVbVo4RGs?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-f496e3614fe3.webp",
+    "image_source_url": "https://www.junonews.com/p/rcmp-awarded-84m-in-black-hawk-border-contracts",
+    "image_credit": "Juno News"
   },
   {
     "id": "news-f60bf46051fe",
@@ -5367,9 +5411,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHdPNUVsWmZkcG1FUEdzb2ZEVHBvcW9jLXBNNE14QjlnRmFDMFN3SUVybVp4STJ5U1NGQkVodDllcUlkZDlzRWhpS0VUczRpZTQ2LVRrZVRhOFJ3aFdZOTBQRmRVaUNZd3V5VUZKYUdNLWgyWUFWei1vcTZhcFdVcV9xRmVHWG82SlpIdTJad2lHbXRZV09SYUszX3V3eTJFUXRPcGRpMGZXRG8?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-1db5094d403e.webp",
-    "image_source_url": "https://canada.constructconnect.com/dcn/news/labour/2026/10/liberals-announce-258-6m-fund-for-skilled-worker-training-in-critical-sectors",
-    "image_credit": "constructconnect.com"
+    "image_url": "/story-images/news/news-086732d628cb.webp",
+    "image_source_url": "https://www.ctvnews.ca/canada/article/liberals-announce-2586m-fund-for-skilled-worker-training-in-critical-sectors/",
+    "image_credit": "BNN Bloomberg"
   },
   {
     "id": "news-bb6638faed17",
@@ -6573,9 +6617,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGg3OUpNMTVPRTNZQkxPRG81NlRidzBPNW4tVkNGbTdWMmVKUGVTaVRtcHZ1cFZCVF9EWjIzRXUzd3VRa05RZllEVXBqTi14amw2X0wweDh1RmRxcDAwUVBkZk9sZmNfYkxmOHRvdXJUXzA1ZE41VmNIbFlBaVRiZlpxSVpDa3dGd0NDOHItb3NEZnljSUhtTHQzeFBhcmVJRGRBbDhVai0tZXJWdHRz?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-f01cf9c0f716.webp",
-    "image_source_url": "https://immigcanada.com/canada-invests-1-2-million-to-strengthen-francophone-immigration-across-three-regions/",
-    "image_credit": "ImmigCanada"
+    "image_url": null,
+    "image_source_url": null,
+    "image_credit": null
   },
   {
     "id": "news-49759a60c6c4",
@@ -6621,7 +6665,7 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWUlXckpRMloxRUZsTzNJdHhETE5mY3V5RG5tRUhVMFRtOFlfMTRYazRMV3k2U0VtUk1Iamk0aFp6T2NJY1ctN3RzdS1ha2F6VHBEaWN2U0tVSExLNnRYMHJPMm5LaUVBc0dfdGRkZW03VFVBSkxMRU1va192R0VpU0xPLXdxR1ZTcG16c1U1SmtsVGkzWGR4N2RTbDluMEtFamhLX2xJVHNGWDRHVDkyWVVwekVGZ2Q1bXRjbFA1MlRxaWdPNGt5SVdtVkZaY0l4X042VUhrSk9LQ1FTUzV1aHVSaw?oc=5"
       }
     ],
-    "image_url": "/story-images/news/news-05746d9a4102.webp",
+    "image_url": "/story-images/news/news-a728b805374d.webp",
     "image_source_url": "https://www.ctvnews.ca/atlantic/new-brunswick/article/ottawa-spending-58m-on-health-centre-near-dorchester-penitentiary-in-new-brunswick/",
     "image_credit": "CTV News"
   },
@@ -7403,9 +7447,9 @@
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYi1uYmFUZzRjYXYxdEZxNHVGeTNLdXRJZW5fSUdQVUdaakZWN29XU2NkSlRxUEhMSzlmMDlfbFd3WmU3WWdFVldNU2ZjSkk0Zm9RUlJyRDFVUlRuVEpXWHRJZGRMTnpEbnR6M0psUm41VW1Ea09IcHRQQWdFVlZYaDhsOUVQTFVxRWRVaTdjWGxub0VkbzQzdTJqcjNoUTFtRUdlYU9lYjY2STJYLXhyN21RVTNWcVZzSVk2bkNMVm9mc0lPc2lZbXE4OVcxaWFJRHNCaVBR?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-753dd62e809f.webp",
+    "image_source_url": "https://ca.finance.yahoo.com/news/federal-government-invests-2-6-210800573.html",
+    "image_credit": "Yahoo! Finance Canada"
   },
   {
     "id": "news-c63a206fc7f1",
@@ -7447,9 +7491,9 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzNiMTl2UlJyNFZ2SGRJSDhQX25ZZU1OV1ZSU3llS0ZWb3JKV25xanpOaEphenR0QzhkdXJ3cUJwWFB4VENVVDVvS0RhYnhQSmc4MjdTa1htSExDbXJNZmwxbTc5NlZjaDdZWnZSMUtJTEJVR0Y5VU5nMzZvdU40TF9YLTZaUFYzdmx1TEt1U1hMNm9ZcGQ4YjFLb01lWWkzNmdrbndXSHpWUzA?oc=5"
       }
     ],
-    "image_url": null,
-    "image_source_url": null,
-    "image_credit": null
+    "image_url": "/story-images/news/news-fc05078c77b4.webp",
+    "image_source_url": "https://www.stocktitan.net/sec-filings/ZTEKF/6-k-zentek-ltd-current-report-foreign-issuer-65b32e07a11c.html",
+    "image_credit": "Stock Titan"
   },
   {
     "id": "news-631c30f4a1ce",
